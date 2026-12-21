@@ -42,7 +42,7 @@ Open question: licensing and rate limits for each.
 - Crowdsourced corrections.
 
 ## 6. Open questions
-1. Region: US only first? Which states or parks?
+1. ~~Region~~ Decided: phase 1 is Recreation.gov sites; phase 2 expands to California state-level booking systems.
 2. Platform: web app, mobile, or both?
 3. Is crowdsourcing in scope for v1?
 4. Does the user's own vehicle profile (battery, efficiency, charge port, adapters) feed range math?
@@ -62,4 +62,5 @@ Open question: licensing and rate limits for each.
 ## 8. Decision log
 - 2026-12-21: Primary use case is picking a campsite to book.
 - 2026-12-21: Live site availability is in scope, alongside EV charging info.
+- 2026-12-21: Phase 1 = Recreation.gov sites. Phase 2 = California state region.
 - 2026-12-21: Plan lives in Obsidian; copy kept in repo at `docs/plan/` until a vault connection exists.
