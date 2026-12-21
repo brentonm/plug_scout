@@ -120,2256 +120,3436 @@
    "name": "POTWISHA CAMPGROUND",
    "lat": 36.5174444,
    "lng": -118.800375,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 34,
+    "MANAGEMENT": 3,
+    "TENT ONLY NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232818",
    "name": "Rock Creek (Sierra National Forest, CA)",
    "lat": 37.2911111,
    "lng": -119.3594444,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 24
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232045",
    "name": "FORBES CREEK",
    "lat": 39.1311111,
    "lng": -120.7819444,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233129",
    "name": "POMO DAY USE AREA",
    "lat": 39.2355556,
    "lng": -123.1830556,
-   "types": null,
+   "types": {
+    "GROUP PICNIC AREA": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233993",
    "name": "FISHERMANS GROUP",
    "lat": 34.2467083,
    "lng": -117.1108222,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 1,
+    "GROUP WALK TO": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232869",
    "name": "COLD CREEK",
    "lat": 39.5427778,
    "lng": -120.3147222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 10,
+    "WALK TO": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232889",
    "name": "CAMP THREE CAMPGROUND",
    "lat": 35.809269,
    "lng": -118.453606,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 48,
+    "GROUP STANDARD NONELECTRIC": 3,
+    "MANAGEMENT": 3,
+    "WALK TO": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232806",
    "name": "VERMILLION",
    "lat": 37.377661,
    "lng": -119.013861,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 30,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232498",
    "name": "SANTA CRUZ ISLAND SCORPION",
    "lat": 34.0482444,
    "lng": -119.5615972,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 6,
+    "TENT ONLY NONELECTRIC": 25
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233839",
    "name": "DIRT FLAT",
    "lat": 37.668233,
    "lng": -119.839488,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234001",
    "name": "LOS PRIETOS",
    "lat": 34.5416667,
    "lng": -119.8091667,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 29,
+    "TENT ONLY NONELECTRIC": 8,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234224",
    "name": "POSO GUARD STATION CABIN",
    "lat": 35.807692,
    "lng": -118.643928,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "82859",
+     "loop": "AREA POSO GUARD STATION CABIN",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 35.803785,
+     "lng": -118.646405
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232302",
    "name": "RED FIR",
    "lat": 39.0022222,
    "lng": -120.3125,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232117",
    "name": "TRUMBULL LAKE",
    "lat": 38.0505556,
    "lng": -119.2572222,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 12,
+    "STANDARD NONELECTRIC": 29,
+    "RV NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232049",
    "name": "GERLE CREEK",
    "lat": 38.975,
    "lng": -120.3916667,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 31,
+    "STANDARD NONELECTRIC": 19
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233404",
    "name": "LAKE MARY CAMPGROUND",
    "lat": 37.607321,
    "lng": -119.006422,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 48
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "273816",
    "name": "CEDAR FLAT GROUP CAMPGROUND",
    "lat": 37.2770083,
    "lng": -118.1514722,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232398",
    "name": "AGNEW HORSE CAMP",
    "lat": 37.683091,
    "lng": -119.089523,
-   "types": null,
+   "types": {
+    "EQUESTRIAN NONELECTRIC": 4,
+    "MANAGEMENT": 10
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251578",
    "name": "WRIGHTS LAKE EQUESTRIAN CAMPGROUND",
    "lat": 38.8419111,
    "lng": -120.2352056,
-   "types": null,
+   "types": {
+    "EQUESTRIAN NONELECTRIC": 15
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232090",
    "name": "ROBINSON CREEK NORTH",
    "lat": 38.1861111,
    "lng": -119.3175,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 29,
+    "MANAGEMENT": 24
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232502",
    "name": "ANACAPA ISLAND",
    "lat": 34.0141917,
    "lng": -119.3677889,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 14,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234000",
    "name": "TENT PEG GROUP",
    "lat": 34.262011,
    "lng": -117.100292,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232888",
    "name": "GIANT GAP",
    "lat": 39.1388889,
    "lng": -120.7922222,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 3,
+    "TENT ONLY NONELECTRIC": 5,
+    "STANDARD NONELECTRIC": 22
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231956",
    "name": "AGNEW MEADOWS GROUP CAMP",
    "lat": 37.683091,
    "lng": -119.089523,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234524",
    "name": "JUNIPER LAKE GROUP",
    "lat": 40.4511111,
    "lng": -121.2958333,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232057",
    "name": "HEART BAR EQUESTRIAN",
    "lat": 34.159537,
    "lng": -116.785641,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232031",
    "name": "COUNCIL",
    "lat": 34.171543,
    "lng": -116.882146,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232500",
    "name": "SANTA BARBARA ISLAND",
    "lat": 33.47985,
    "lng": -119.0298917,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 20,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232908",
    "name": "UPPER LITTLE TRUCKEE",
    "lat": 39.491404,
    "lng": -120.244858,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 21,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232909",
    "name": "CRANE VALLEY",
    "lat": 37.333279,
    "lng": -119.586071,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233285",
    "name": "PONDEROSA COVE CAMPGROUND",
    "lat": 38.8741667,
    "lng": -120.6027778,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234210",
    "name": "PROSSER FAMILY",
    "lat": 39.377646,
    "lng": -120.162514,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 29,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232069",
    "name": "LONE PINE",
    "lat": 36.5976111,
    "lng": -118.1848056,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 23,
+    "WALK TO": 3,
+    "GROUP TENT ONLY AREA NONELECTRIC": 1,
+    "TENT ONLY NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234106",
    "name": "FREMONT CAMPGROUND",
    "lat": 34.5430556,
    "lng": -119.8202778,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 9,
+    "WALK TO": 5,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233104",
    "name": "VAN VLECK BUNKHOUSE",
    "lat": 38.9291667,
    "lng": -120.325,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232187",
    "name": "Silver Creek",
    "lat": 38.5889722,
    "lng": -119.7871667,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 22
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232914",
    "name": "LONG POINT (CA)",
    "lat": 40.1783333,
    "lng": -120.5783333,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 31,
+    "GROUP STANDARD NONELECTRIC": 4,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232877",
    "name": "SWEETWATER",
    "lat": 37.365,
    "lng": -119.3522222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233431",
    "name": "BOAT-IN SITES (LAKE SONOMA)",
    "lat": 38.7083333,
    "lng": -123.0,
-   "types": null,
+   "types": {
+    "BOAT IN": 104,
+    "GROUP STANDARD AREA NONELECTRIC": 1,
+    "MANAGEMENT": 1,
+    "HIKE TO": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232829",
    "name": "SPRING CREEK",
    "lat": 39.8958333,
    "lng": -120.1763889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 34,
+    "MANAGEMENT": 22
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232804",
    "name": "MONO CREEK",
    "lat": 37.355428,
    "lng": -118.99679,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 11
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232890",
    "name": "FAIRVIEW CAMPGROUND",
    "lat": 35.928642,
    "lng": -118.490765,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 13,
+    "RV NONELECTRIC": 35,
+    "STANDARD NONELECTRIC": 6,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232293",
    "name": "PIONEER TRAIL",
    "lat": 38.1875,
    "lng": -119.9875,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232450",
    "name": "Lower Pines Campground",
    "lat": 37.7408333,
    "lng": -119.5666667,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 62,
+    "RV NONELECTRIC": 12,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232809",
    "name": "BELKNAP",
    "lat": 36.141696,
    "lng": -118.599674,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 15
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232808",
    "name": "BADGER FLATS GROUP",
    "lat": 37.271486,
    "lng": -119.118977,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234344",
    "name": "CARTER MEADOWS HORSE GROUP",
    "lat": 41.222,
    "lng": -122.911,
-   "types": null,
+   "types": {
+    "GROUP EQUESTRIAN": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234633",
    "name": "SYCAMORE GROVE (RED BLUFF) CAMPGROUND",
    "lat": 40.1560528,
    "lng": -122.2040694,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "STANDARD NONELECTRIC": 20,
+    "GROUP STANDARD AREA NONELECTRIC": 1,
+    "STANDARD ELECTRIC": 9,
+    "RV ELECTRIC": 1
+   },
+   "electric_sites": 10,
+   "amps_counts": {
+    "50": 10
+   },
+   "sites": [
+    {
+     "site_id": "78635",
+     "loop": "SYCAMORE GROVE (RED BLUFF) CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.154893,
+     "lng": -122.201058
+    },
+    {
+     "site_id": "78371",
+     "loop": "SYCAMORE GROVE (RED BLUFF) CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.155126,
+     "lng": -122.201665
+    },
+    {
+     "site_id": "78758",
+     "loop": "SYCAMORE GROVE (RED BLUFF) CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.155364,
+     "lng": -122.20211
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233347",
    "name": "MINERSVILLE CAMPGROUND",
    "lat": 40.8516667,
    "lng": -122.8113889,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "STANDARD NONELECTRIC": 13,
+    "STANDARD ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "100": 1
+   },
+   "sites": [
+    {
+     "site_id": "78947",
+     "loop": "MINERSVILLE CAMPGROUND",
+     "amps": 100,
+     "amps_status": "known",
+     "amps_raw": "100",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.851126,
+     "lng": -122.812673
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232792",
    "name": "PARADISE COVE",
    "lat": 35.649569,
    "lng": -118.42702,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 51
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251008",
    "name": "Crystal Springs Campground Mid-Sized Group Sites",
    "lat": 36.744675,
    "lng": -118.9617861,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 14
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "273757",
    "name": "Aquatic Park Cove, Black Point Overnight Anchoring, Sailing Vessels only (auxiliary engine OK)",
    "lat": 37.80886672,
    "lng": -122.4240846,
-   "types": null,
+   "types": {
+    "ANCHORAGE": 12
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231967",
    "name": "BUTTERCUP GROUP CAMP",
    "lat": 34.235479,
    "lng": -116.880603,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231965",
    "name": "BLUFF MESA GROUP CAMP",
    "lat": 34.223418,
    "lng": -116.971633,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234457",
    "name": "CAMP FOUR AND HALF CABIN",
    "lat": 36.86234611,
    "lng": -119.1224377,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231970",
    "name": "GRAYS PEAK GROUP CAMP",
    "lat": 34.273467,
    "lng": -116.970668,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232262",
    "name": "PIPI CAMPGROUND",
    "lat": 38.5736111,
    "lng": -120.4375,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 33,
+    "MANAGEMENT": 23,
+    "TENT ONLY NONELECTRIC": 16,
+    "WALK TO": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232238",
    "name": "MCGEE CREEK",
    "lat": 37.5644444,
    "lng": -118.7847222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 28
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232295",
    "name": "HEART BAR CAMPGROUND",
    "lat": 34.159537,
    "lng": -116.785641,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 63,
+    "RV NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231975",
    "name": "BARTON FLATS",
    "lat": 34.17055,
    "lng": -116.874553,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 52,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232037",
    "name": "DOGWOOD                                      ",
    "lat": 34.23487,
    "lng": -117.214257,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "MANAGEMENT": 5,
+    "STANDARD NONELECTRIC": 34,
+    "TENT ONLY NONELECTRIC": 35,
+    "STANDARD ELECTRIC": 18
+   },
+   "electric_sites": 18,
+   "amps_counts": {
+    "50": 6,
+    "30": 12
+   },
+   "sites": [
+    {
+     "site_id": "70117",
+     "loop": "SING",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50 /50/30",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 34.233602,
+     "lng": -117.213184
+    },
+    {
+     "site_id": "70482",
+     "loop": "SING",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 34.233,
+     "lng": -117.212718
+    },
+    {
+     "site_id": "70559",
+     "loop": "SING",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50 /30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 34.233404,
+     "lng": -117.212116
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233685",
    "name": "WILD HORSE EQUESTRIAN FAMILY",
    "lat": 34.155262,
    "lng": -116.781601,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 11
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234753",
    "name": "CANYON VIEW GROUP SITES",
    "lat": 36.7872222,
    "lng": -118.6652778,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 16
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234750",
    "name": "JUANITA LAKE GROUP CAMPSITE",
    "lat": 41.815523,
    "lng": -122.12339,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "249982",
    "name": "BUCKEYE FLAT CAMPGROUND",
    "lat": 36.5210556,
    "lng": -118.7625972,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 26,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231957",
    "name": "PUMICE FLAT GROUP CAMP",
    "lat": 37.645713,
    "lng": -119.074118,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233440",
    "name": "BUCK RIDGE",
    "lat": 37.125,
    "lng": -119.875,
-   "types": null,
+   "types": {
+    "GROUP SHELTER NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234162",
    "name": "BUTTE LAKE GROUP",
    "lat": 40.565,
    "lng": -121.3052778,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 6
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232881",
    "name": "SOQUEL CAMPGROUND",
    "lat": 37.407883,
    "lng": -119.563577,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 21,
+    "MANAGEMENT": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232422",
    "name": "Saddlebag Lake Trailhead Group Camp",
    "lat": 37.964335,
    "lng": -119.27231,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234382",
    "name": "SPANISH CREEK CAMPGROUND",
    "lat": 40.0269444,
    "lng": -120.9644444,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 20,
+    "TENT ONLY NONELECTRIC": 4,
+    "GROUP STANDARD NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232887",
    "name": "SHIRTTAIL CREEK",
    "lat": 39.141923,
    "lng": -120.786486,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 12,
+    "STANDARD NONELECTRIC": 27,
+    "TENT ONLY NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232322",
    "name": "PANTHER FLAT CAMPGROUND",
    "lat": 41.8430556,
    "lng": -123.9305556,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 38,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232263",
    "name": "SILVER LAKE EAST- ELDORADO",
    "lat": 38.675,
    "lng": -119.8875,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 43,
+    "TENT ONLY NONELECTRIC": 4,
+    "RV NONELECTRIC": 1,
+    "MANAGEMENT": 18
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232032",
    "name": "COYOTE GROUP",
    "lat": 39.1355556,
    "lng": -120.4105556,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232249",
    "name": "HANNA FLAT",
    "lat": 34.287924,
    "lng": -116.974157,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 30,
+    "STANDARD NONELECTRIC": 37
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251446",
    "name": "WYANDOTTE A CAMPGROUND",
    "lat": 39.745,
    "lng": -120.9875,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 28
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232446",
    "name": "Wawona Campground",
    "lat": 37.5730556,
    "lng": -119.665,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 65,
+    "MANAGEMENT": 1,
+    "WALK TO": 10,
+    "RV NONELECTRIC": 2,
+    "TENT ONLY NONELECTRIC": 20,
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234111",
    "name": "SOUTH SHORE CAMPGROUND",
    "lat": 38.5330556,
    "lng": -120.2347222,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 12,
+    "STANDARD NONELECTRIC": 9,
+    "MANAGEMENT": 13
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232236",
    "name": "BIG PINE CANYON",
    "lat": 37.1283333,
    "lng": -118.4222222,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232367",
    "name": "CRAGS CAMPGROUND",
    "lat": 38.1736111,
    "lng": -119.3041667,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 6,
+    "STANDARD NONELECTRIC": 21,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234663",
    "name": "PALISADES GROUP CAMPGROUND",
    "lat": 37.4833333,
    "lng": -118.7166667,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233235",
    "name": "REVERSED CREEK CAMPGROUND",
    "lat": 37.771241,
    "lng": -119.083375,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 16
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233701",
    "name": "Chowchilla Recreation Area Day Use",
    "lat": 37.225,
    "lng": -119.9830556,
-   "types": null,
+   "types": {
+    "GROUP PICNIC AREA": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233664",
    "name": "WARM SPRINGS REC AREA",
    "lat": 38.7177778,
    "lng": -122.9991667,
-   "types": null,
+   "types": {
+    "GROUP SHELTER NONELECTRIC": 6
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231972",
    "name": "JUNIPER SPRINGS GROUP CAMP",
    "lat": 34.219802,
    "lng": -116.716847,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233772",
    "name": "DIMOND O",
    "lat": 37.825,
    "lng": -119.8611111,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 22,
+    "TENT ONLY NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231971",
    "name": "IRONWOOD GROUP CAMP",
    "lat": 34.304141,
    "lng": -117.013193,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234587",
    "name": "NORTH FORK (CA)",
    "lat": 39.271467,
    "lng": -120.658122,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 1,
+    "STANDARD NONELECTRIC": 13,
+    "TENT ONLY NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233879",
    "name": "South Fork Group - Eldorado NF (CA)",
    "lat": 38.94833,
    "lng": -120.402133,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232915",
    "name": "BOULDER CREEK (CA)",
    "lat": 40.1833333,
    "lng": -120.6119444,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 42,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232061",
    "name": "ICE HOUSE",
    "lat": 38.8233333,
    "lng": -120.3588889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 60,
+    "RV NONELECTRIC": 17,
+    "WALK TO": 10,
+    "MANAGEMENT": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "272247",
    "name": "CRYSTAL CREEK PRIMITIVE CAMPGROUND",
    "lat": 40.6422222,
    "lng": -122.6708333,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232812",
    "name": "COLLEGE",
    "lat": 37.25251,
    "lng": -119.170252,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 10
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234135",
    "name": "FASHODA",
    "lat": 38.8682,
    "lng": -120.3974611,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 30
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231973",
    "name": "MARION MOUNTAIN",
    "lat": 33.7916667,
    "lng": -116.7319444,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 11,
+    "STANDARD NONELECTRIC": 15,
+    "TENT ONLY NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234329",
    "name": "TWIN LAKES CAMPGROUND",
    "lat": 37.616109,
    "lng": -119.00664,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 93,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232913",
    "name": "LONE ROCK (CA)",
    "lat": 40.1952778,
    "lng": -120.6172222,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "STANDARD NONELECTRIC": 83,
+    "GROUP STANDARD ELECTRIC": 1,
+    "MANAGEMENT": 2,
+    "STANDARD ELECTRIC": 1
+   },
+   "electric_sites": 2,
+   "amps_counts": {
+    "unknown": 2
+   },
+   "sites": [
+    {
+     "site_id": "88927",
+     "loop": "AREA LONE ROCK",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.190805353,
+     "lng": -120.613709024
+    },
+    {
+     "site_id": "89540",
+     "loop": "AREA LONE ROCK",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.191074774,
+     "lng": -120.613415506
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232138",
    "name": "WHEELER GORGE",
    "lat": 34.5119444,
    "lng": -119.2736111,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 23,
+    "STANDARD NONELECTRIC": 66
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232883",
    "name": "GRANITE FLAT (CALIFORNIA)",
    "lat": 39.2991667,
    "lng": -120.2036111,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 66,
+    "WALK TO": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232768",
    "name": "Nevada Beach Campground",
    "lat": 38.981464,
    "lng": -119.95154,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 54
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232455",
    "name": "DRY CREEK GROUP CAMPGROUND (Whiskeytown NRA)",
    "lat": 40.6255556,
    "lng": -122.5808333,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232793",
    "name": "PIONEER POINT",
    "lat": 35.65021,
    "lng": -118.486713,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 80
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231947",
    "name": "FALCON GROUP",
    "lat": 33.6558333,
    "lng": -117.4602778,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234458",
    "name": "Big Meadows Cabin (CA)",
    "lat": 36.7188889,
    "lng": -118.835,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "68112",
+     "loop": "AREA BIG MEADOWS CABIN",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 36.719309,
+     "lng": -118.835211
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232366",
    "name": "WOLF CREEK CALIFORNIA",
    "lat": 38.8830556,
    "lng": -120.4,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 40,
+    "GROUP TENT ONLY AREA NONELECTRIC": 1,
+    "GROUP STANDARD NONELECTRIC": 2,
+    "TENT ONLY NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231974",
    "name": "TANGLEWOOD GROUP CAMP",
    "lat": 34.29285,
    "lng": -116.864235,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234761",
    "name": "LOST CLAIM",
    "lat": 37.8211111,
    "lng": -120.0486111,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 3,
+    "TENT ONLY NONELECTRIC": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232136",
    "name": "DINKEY CREEK",
    "lat": 37.068093,
    "lng": -119.157025,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 51,
+    "STANDARD NONELECTRIC": 71,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232827",
    "name": "QUAKING ASPEN",
    "lat": 36.121133,
    "lng": -118.543681,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 27,
+    "GROUP TENT ONLY AREA NONELECTRIC": 4,
+    "YURT": 6,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232107",
    "name": "STUMPY MEADOWS",
    "lat": 38.9041667,
    "lng": -120.5916667,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 28,
+    "TENT ONLY NONELECTRIC": 10,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232267",
    "name": "RED FEATHER CALIFORNIA",
    "lat": 39.7352778,
    "lng": -120.9530556,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 59
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234401",
    "name": "CURLY JACK CAMPGROUND",
    "lat": 41.786203,
    "lng": -123.390821,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 4,
+    "STANDARD NONELECTRIC": 12
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233681",
    "name": "OSO GROUP",
    "lat": 34.175705,
    "lng": -116.862455,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232832",
    "name": "LIGHTNING TREE",
    "lat": 39.9254556,
    "lng": -120.5104944,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 39,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234756",
    "name": "CHERRY VALLEY",
    "lat": 37.9855556,
    "lng": -119.9169444,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 31,
+    "TENT ONLY NONELECTRIC": 14
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232753",
    "name": "Antlers (Shasta Lake, CA)",
    "lat": 40.8875,
    "lng": -122.3775,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 58
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234369",
    "name": "HIRZ MOUNTAIN LOOKOUT",
    "lat": 40.9136111,
    "lng": -122.2625,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231948",
    "name": "BOULDER OAKS EQST",
    "lat": 32.7302778,
    "lng": -116.4825,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 20,
+    "EQUESTRIAN NONELECTRIC": 13
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232471",
    "name": "COTTONWOOD GROUP",
    "lat": 33.75,
    "lng": -115.825,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232242",
    "name": "UPPER SAGE FLAT",
    "lat": 37.1258333,
    "lng": -118.4338889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 20,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233344",
    "name": "MARY SMITH CAMPGROUND",
    "lat": 40.9261111,
    "lng": -122.9152778,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "TENT ONLY NONELECTRIC": 12,
+    "YURT": 6
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234131",
    "name": "CALPINE LOOKOUT",
    "lat": 39.6788889,
    "lng": -120.4622222,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234404",
    "name": "POST CREEK GUARD STATION",
    "lat": 40.2333333,
    "lng": -122.9169444,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233683",
    "name": "ACORN CAMPGROUND",
    "lat": 38.1762611,
    "lng": -120.7997222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 126,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232248",
    "name": "HAT CREEK",
    "lat": 40.6677778,
    "lng": -121.4455556,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 67,
+    "STANDARD NONELECTRIC": 9,
+    "GROUP STANDARD NONELECTRIC": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234654",
    "name": "SLY GUARD CABIN",
    "lat": 38.7086111,
    "lng": -120.5952778,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "50": 1
+   },
+   "sites": [
+    {
+     "site_id": "80967",
+     "loop": "SLY GUARD CABIN",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 38.710186,
+     "lng": -120.593051
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232859",
    "name": "EMIGRANT GROUP",
    "lat": 39.4705556,
    "lng": -120.1163889,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "GROUP STANDARD NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232047",
    "name": "FRENCH MEADOWS",
    "lat": 39.1138889,
    "lng": -120.4238889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 61,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232822",
    "name": "LONG MEADOW GROUP",
    "lat": 35.97945,
    "lng": -118.582024,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234290",
    "name": "Coldwater Campground - Inyo NF (CA)",
    "lat": 37.599495,
    "lng": -118.996669,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 74
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233439",
    "name": "BUCKHORN",
    "lat": 39.8120972,
    "lng": -122.3668389,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 87,
+    "WALK TO": 5,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "273376",
    "name": "EAST WEAVER GROUP CAMPGROUND",
    "lat": 40.773,
    "lng": -122.9209889,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251582",
    "name": "RED FIR FLAT GROUP CAMPGROUND",
    "lat": 41.3438889,
    "lng": -122.2533333,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232234",
    "name": "HAYWARD FLAT",
    "lat": 40.8744444,
    "lng": -122.7691667,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 84,
+    "MANAGEMENT": 25
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233302",
    "name": "PYRAMID LAKE - EMIGRANT LANDING DAY USE AREA",
    "lat": 34.65,
    "lng": -118.7666667,
-   "types": null,
+   "types": {
+    "MOORING": 150,
+    "PICNIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251855",
    "name": "CROCKER GUARD STATION",
    "lat": 39.8935333,
    "lng": -120.4236833,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232891",
    "name": "GOLDLEDGE CAMPGROUND",
    "lat": 35.873904,
    "lng": -118.456501,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 27,
+    "WALK TO": 9,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232268",
    "name": "JUNE LAKE",
    "lat": 37.782138,
    "lng": -119.075254,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 21,
+    "TENT ONLY NONELECTRIC": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232764",
    "name": "NELSON POINT",
    "lat": 40.8483333,
    "lng": -122.3458333,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 9,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "272300",
    "name": "JUMBO ROCKS CAMPGROUND",
    "lat": 33.9922222,
    "lng": -116.0625,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 74,
+    "STANDARD NONELECTRIC": 44,
+    "MANAGEMENT": 5,
+    "RV NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234006",
    "name": "HARVEY WEST CABIN",
    "lat": 38.755,
    "lng": -120.275,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232453",
    "name": "Bridalveil Creek Campground",
    "lat": 37.6622222,
    "lng": -119.6197222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 78,
+    "TENT ONLY NONELECTRIC": 26,
+    "GROUP TENT ONLY AREA NONELECTRIC": 2,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232901",
    "name": "CHRISTIE CAMPGROUND",
    "lat": 40.5663889,
    "lng": -120.8387833,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 51,
+    "RV NONELECTRIC": 5,
+    "GROUP STANDARD NONELECTRIC": 10,
+    "MANAGEMENT": 3
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231969",
    "name": "FERN BASIN",
    "lat": 33.7886111,
    "lng": -116.7377778,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 15,
+    "MANAGEMENT": 8
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232783",
    "name": "COVE GROUP",
    "lat": 36.665041,
    "lng": -118.838729,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232021",
    "name": "BLACK OAK",
    "lat": 38.9041667,
    "lng": -120.5875,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 3,
+    "GROUP RV AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233218",
    "name": "FIR COVE CAMPGROUND",
    "lat": 40.3441667,
    "lng": -123.4030556,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 14
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "255303",
    "name": "MEDICINE LAKE RECREATION AREA",
    "lat": 41.5858444,
    "lng": -121.5855694,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 75
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232240",
    "name": "TABLE MOUNTAIN (INYO)",
    "lat": 37.2080556,
    "lng": -118.5683333,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232448",
    "name": "Tuolumne Meadows Campground",
    "lat": 37.8711111,
    "lng": -119.36,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 7,
+    "STANDARD NONELECTRIC": 116,
+    "TENT ONLY NONELECTRIC": 135,
+    "MANAGEMENT": 19,
+    "WALK TO": 6,
+    "HIKE TO": 25,
+    "RV NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234400",
    "name": "SARAH TOTTEN CAMPGROUND",
    "lat": 41.786784,
    "lng": -123.053517,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 9,
+    "GROUP STANDARD AREA NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232246",
    "name": "ALMANOR",
    "lat": 40.2169444,
    "lng": -121.1677778,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 34,
+    "STANDARD NONELECTRIC": 17,
+    "TENT ONLY NONELECTRIC": 2,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "231954",
    "name": "WRIGHTS LAKE",
    "lat": 38.8494444,
    "lng": -120.2311111,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 37,
+    "WALK TO": 9,
+    "TENT ONLY NONELECTRIC": 19,
+    "MANAGEMENT": 12
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251550",
    "name": "OBSERVATION POINT PICNIC SHELTER (CA)",
    "lat": 38.1547222,
    "lng": -120.8136111,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "GROUP SHELTER ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "15": 1
+   },
+   "sites": [
+    {
+     "site_id": "96764",
+     "loop": "OBSERVATION PT",
+     "amps": 15,
+     "amps_status": "known",
+     "amps_raw": "15",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": null,
+     "lng": null
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232123",
    "name": "WHITNEY PORTAL",
    "lat": 36.5898611,
    "lng": -118.2297778,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 3,
+    "STANDARD NONELECTRIC": 26,
+    "TENT ONLY NONELECTRIC": 16,
+    "MANAGEMENT": 1,
+    "WALK TO": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234262",
    "name": "BEAR BASIN LOOKOUT AND CABIN",
    "lat": 41.8091667,
    "lng": -123.74,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232782",
    "name": "PRINCESS",
    "lat": 36.802784,
    "lng": -118.938083,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 64,
+    "TENT ONLY NONELECTRIC": 18,
+    "MANAGEMENT": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232052",
    "name": "GRAYS MEADOWS",
    "lat": 36.7688889,
    "lng": -118.295,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 22,
+    "STANDARD NONELECTRIC": 31
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232910",
    "name": "RECREATION POINT",
    "lat": 37.328579,
    "lng": -119.57993,
-   "types": null,
+   "types": {
+    "GROUP PICNIC AREA": 3,
+    "GROUP TENT ONLY AREA NONELECTRIC": 4
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232893",
    "name": "COY FLAT",
    "lat": 36.127579,
    "lng": -118.618891,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 19
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232068",
    "name": "LOBO GROUP",
    "lat": 34.176131,
    "lng": -116.861995,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234133",
    "name": "SILVER CREEK GROUP CAMPGROUND",
    "lat": 38.8269444,
    "lng": -120.39,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "273378",
    "name": "HIRZ CABIN",
    "lat": 40.8740917,
    "lng": -122.2356194,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "104250",
+     "loop": "HIRZ CABIN",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.8740917,
+     "lng": -122.2356194
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233101",
    "name": "ASPEN GROUP (INYO)",
    "lat": 37.5236111,
    "lng": -118.7119444,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233096",
    "name": "HIRZ BAY GROUP 1",
    "lat": 40.8666667,
    "lng": -122.2530556,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232296",
    "name": "NORTH SHORE (CA)",
    "lat": 34.266668,
    "lng": -117.168046,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 17,
+    "TENT ONLY NONELECTRIC": 24,
+    "STANDARD NONELECTRIC": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232362",
    "name": "STONEY GROUP SHASTA-TRINITY",
    "lat": 40.8513889,
    "lng": -122.8502778,
-   "types": null,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234039",
    "name": "MANZANITA LAKE",
    "lat": 40.5291667,
    "lng": -121.5638889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 133,
+    "MANAGEMENT": 10,
+    "TENT ONLY NONELECTRIC": 36,
+    "RV NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232760",
    "name": "BAILEY COVE",
    "lat": 40.8016667,
    "lng": -122.2819444,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 7
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234650",
    "name": "MAD RIVER CAMPGROUND",
    "lat": 40.4036111,
    "lng": -123.4672222,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 35
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232762",
    "name": "HIRZ BAY",
    "lat": 40.8666667,
    "lng": -122.2530556,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 5,
+    "STANDARD NONELECTRIC": 47
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234436",
    "name": "LITTLE MT. HOFFMAN LOOKOUT",
    "lat": 41.5786111,
    "lng": -121.6597222,
-   "types": null,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232833",
    "name": "GRIZZLY",
    "lat": 39.8872222,
    "lng": -120.4725,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 55,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232030",
    "name": "COON CREEK GROUP CAMPGROUND",
    "lat": 34.150014,
    "lng": -116.771205,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "10029012",
    "name": "Valley Oak Recreation Area",
    "lat": null,
    "lng": null,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 10,
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "273375",
    "name": "GREGORY CREEK GROUP CAMPGROUND",
    "lat": 40.8879722,
    "lng": -122.36815,
-   "types": null,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "272248",
    "name": "PELTIER BRIDGE PRIMITIVE CAMPGROUND",
    "lat": 40.5858333,
    "lng": -122.5516667,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 9
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232321",
    "name": "WHITE CLOUD",
    "lat": 39.320037,
    "lng": -120.846651,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 36,
+    "TENT ONLY NONELECTRIC": 8,
+    "MANAGEMENT": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "251615",
    "name": "BRIDAL VEIL GROUP AREA AND PICNIC GROUND",
    "lat": 38.7663889,
    "lng": -120.4825,
-   "types": null,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233933",
    "name": "QUAKING ASPEN CABIN",
    "lat": 36.121133,
    "lng": -118.543681,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "84636",
+     "loop": "AREA QUAKING ASPEN CABIN",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 36.121815,
+     "lng": -118.544509
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232070",
    "name": "LOON LAKE",
    "lat": 38.9833333,
    "lng": -120.33,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 22,
+    "EQUESTRIAN NONELECTRIC": 8,
+    "GROUP STANDARD NONELECTRIC": 3,
+    "STANDARD NONELECTRIC": 49
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233537",
    "name": "LIBERTY GLEN (LAKE SONOMA)",
    "lat": 38.7136111,
    "lng": -123.0563889,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 95,
+    "GROUP STANDARD NONELECTRIC": 2,
+    "CABIN NONELECTRIC": 1,
+    "GROUP EQUESTRIAN": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233842",
    "name": "DRY GULCH",
    "lat": 37.671086,
    "lng": -119.8362,
-   "types": null,
+   "types": {
+    "TENT ONLY NONELECTRIC": 5
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232769",
    "name": "FALLEN LEAF CAMPGROUND",
    "lat": 38.926376,
    "lng": -120.046995,
-   "types": null,
-   "electric_sites": 0,
-   "amps_counts": {},
-   "sites": [],
+   "types": {
+    "STANDARD NONELECTRIC": 198,
+    "MANAGEMENT": 4,
+    "CABIN ELECTRIC": 6
+   },
+   "electric_sites": 6,
+   "amps_counts": {
+    "unknown": 6
+   },
+   "sites": [
+    {
+     "site_id": "63774",
+     "loop": "Yurts",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": "N/A",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 38.92583874,
+     "lng": -120.05144484
+    },
+    {
+     "site_id": "63105",
+     "loop": "Yurts",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": "N/A",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 38.92747778,
+     "lng": -120.04857259
+    },
+    {
+     "site_id": "63409",
+     "loop": "Yurts",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": "N/A",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 38.92418772,
+     "lng": -120.0529507
+    }
+   ],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232235",
    "name": "TANNERY",
    "lat": 40.8366667,
    "lng": -122.8480556,
-   "types": null,
+   "types": {
+    "MANAGEMENT": 27,
+    "STANDARD NONELECTRIC": 63
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "233102",
    "name": "ROBINSON CREEK SOUTH",
    "lat": 38.1861111,
    "lng": -119.3175,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 14,
+    "WALK TO": 7,
+    "RV NONELECTRIC": 3,
+    "MANAGEMENT": 1,
+    "TENT ONLY NONELECTRIC": 1
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "234156",
    "name": "BUTTE LAKE",
    "lat": 40.565,
    "lng": -121.3052778,
-   "types": null,
+   "types": {
+    "STANDARD NONELECTRIC": 77,
+    "TENT ONLY NONELECTRIC": 2,
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
    "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": []
+   "stages_done": [
+    "campsites"
+   ]
   },
   {
    "id": "232819",
