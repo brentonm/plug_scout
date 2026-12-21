@@ -40,11 +40,38 @@ Both returned auth errors without a key (OCM HTTP 403, NREL connection failed). 
 ## OpenStreetMap Overpass
 Connection failed in this session (no response), so untested. Retry. Worth checking `power_supply` and `capacity:charging` tags on `tourism=camp_site`.
 
+## California sample (2026-12-21, July 2027 availability month)
+Small sample, so treat as indicative only.
+
+**Pass 1: generic search.** 197 California campgrounds found across 12 search points. 32 chosen at random. 1 of 32 had any electric sites: Fallen Leaf (6 cabins, amp attribute reads `N/A`). The rest were non-electric (mostly USFS and NPS tent and standard sites, plus group and boat-in sites).
+
+**Pass 2: searches aimed at RV and hookup campgrounds.** Only 12 California campgrounds came back. 5 of those had electric sites.
+
+| Campground | Sites | Electric sites | Amp attribute on sampled sites |
+|---|---|---|---|
+| Serrano | 109 | 27 | `30 /30` |
+| Dogwood | 87 | 18 | `30`, `50`, `50 /30/50` |
+| North Fork (Plumas) | 21 | 4 | missing |
+| Meeks Bay Resort | 94 | 44 | missing |
+| RV Village, Camp Richardson | 98 | 98 | `30` |
+
+Across the 20 electric sites checked, 12 had an amp value and 8 had none.
+
+### What this means
+- Electric sites are rare among Recreation.gov campgrounds in California. They cluster in RV-oriented and concessionaire-run campgrounds (resorts, lake and national park lodging areas). Most federal campgrounds have none.
+- Amp data is inconsistent: values come as `30`, `30 /30`, `50`, `50 /30/50`, `N/A`, or are missing. Needs normalising, and a "site is electric but amps unknown" state.
+- Even a site marked electric tells you nothing about whether EV charging is allowed or how it is billed.
+- The search endpoint is not a reliable way to list all electric campgrounds. A full ingest needs a different enumeration method (for example RIDB facility lists, or walking the search by area).
+- Because power sites are rare, the app's value is in finding the few that exist, and in showing honest "unknown" for the rest.
+
+## Overpass (OpenStreetMap)
+Retried twice. The TLS connection is reset before any response, and the proxy reports no refusal. Untested. Next step is to retry later or use the official RIDB and an OSM extract instead.
+
 ## Impact on the approaches
 The unofficial Recreation.gov data answers most of the core campsite power question directly for phase 1, so the inference-heavy part of approach B shrinks. The main risks become access stability and terms of service for the unofficial endpoints, plus parsing fees.
 
 ## Next
-1. Get free keys: RIDB, Open Charge Map, NREL.
-2. Sample 20 to 30 California campgrounds and measure how many sites have `electric_hookup` and what amps.
-3. Retry Overpass.
+1. Find a complete way to enumerate California campgrounds with electric sites (RIDB needs a key).
+2. Get free keys: RIDB, Open Charge Map, NREL.
+3. Retry Overpass later.
 4. Review Recreation.gov terms of service.
