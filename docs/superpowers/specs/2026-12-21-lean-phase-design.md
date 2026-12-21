@@ -24,6 +24,9 @@ The owner wants to know which campsites can charge a car. The cheapest way to fi
 ## Non-goals
 Live availability in the app, vehicle and range math, accounts, sharing, other booking systems, any server or database.
 
+## Source change (2026-12-21, owner decision)
+The unofficial recreation.gov endpoints blocked the first run, so the index and details steps now use the official RIDB campsites endpoint (`/api/v1/facilities/{id}/campsites`). It returns site type, loop, coordinates and the Electricity and Water Hookup attributes for every site, so one paged fetch per campground replaces both steps (stage name `campsites`). No unofficial endpoint is used any more. Amps are counted over all electric sites (`amps_counts`), with up to 3 sample sites per loop kept for display. Live availability stays a link out to Recreation.gov.
+
 ## How it runs
 1. **Enumerate** California campgrounds: RIDB list if the key is added, otherwise a grid of the Recreation.gov search endpoint (this found 197 in an earlier test and is likely incomplete).
 2. **Index:** one availability request per campground, for one future month, reveals every site's type (for example `RV ELECTRIC`).

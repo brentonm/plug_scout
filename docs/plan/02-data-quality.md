@@ -1,6 +1,6 @@
 ---
 title: Plug Camper - First run and data quality
-status: run blocked, decision needed
+status: switched to RIDB campsites endpoint, rerun in progress
 created: 2026-12-21
 tags: [plug-camper, research, data]
 ---
@@ -29,3 +29,6 @@ This is the official, documented API whose data reuse is explicitly allowed (cre
 1. Switch the index and detail stages to the RIDB campsites endpoint (recommended). More requests overall because of paging, but all official and rate-limit friendly.
 2. Wait and resume the unofficial endpoint tomorrow at a much slower rate. Risk of being blocked again.
 3. Stop the data project.
+
+## Decision (2026-12-21)
+Owner chose option 1. The pipeline now uses the RIDB campsites endpoint only. The unofficial endpoints are not called. A fresh run is in progress at the spec limits (5 seconds apart, 300 requests a day), so it needs several days; results will be added here.

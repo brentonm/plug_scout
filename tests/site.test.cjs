@@ -33,7 +33,7 @@ const names = page => page.$$eval('.row .name', els => els.map(e => e.textConten
 
 test('lists rows with recreation.gov links', async () => {
   const page = await open();
-  assert.deepStrictEqual((await names(page)).sort(), ['Alpha RV', 'Beta Resort', 'Gamma Cabins']);
+  assert.deepStrictEqual((await names(page)).sort(), ['Alpha RV', 'Beta Resort', 'Gamma Cabins', 'Zeta Mixed']);
   const href = await page.getAttribute('.row[data-id="1"] a.book', 'href');
   assert.strictEqual(href, 'https://www.recreation.gov/camping/campgrounds/1');
   assert.match(await page.textContent('.row[data-id="1"]'), /30 A/);
@@ -44,7 +44,8 @@ test('lists rows with recreation.gov links', async () => {
 test('min amps filter', async () => {
   const page = await open();
   await page.selectOption('#minAmps', '50');
-  assert.deepStrictEqual(await names(page), ['Beta Resort']);
+  assert.deepStrictEqual((await names(page)).sort(), ['Beta Resort', 'Zeta Mixed']);
+  assert.match(await page.textContent('.row[data-id="6"]'), /50 A/);
 });
 
 test('unknown amps are labelled unknown', async () => {
@@ -54,14 +55,14 @@ test('unknown amps are labelled unknown', async () => {
 
 test('missing coordinates are in the list but not on the map', async () => {
   const page = await open();
-  assert.strictEqual(await page.getAttribute('#map', 'data-markers'), '2');
+  assert.strictEqual(await page.getAttribute('#map', 'data-markers'), '3');
   assert.ok((await names(page)).includes('Gamma Cabins'));
 });
 
 test('electric-only off shows all campgrounds, including unknown types', async () => {
   const page = await open();
   await page.uncheck('#electricOnly');
-  assert.strictEqual((await names(page)).length, 5);
+  assert.strictEqual((await names(page)).length, 6);
   assert.match(await page.textContent('.row[data-id="5"]'), /site types unknown/i);
 });
 

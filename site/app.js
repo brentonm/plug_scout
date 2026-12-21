@@ -15,8 +15,8 @@
   function ampsText(c) {
     var best = PlugFilter.bestAmps(c);
     if (best == null) return c.electric_sites > 0 ? 'amps unknown' : '';
-    var site = c.sites.filter(function (s) { return s.amps === best; })[0];
-    var plug = site && site.plug ? ' / ' + esc(site.plug) + ' (' + esc(site.plug_status) + ')' : '';
+    var p = PlugFilter.plugFor(best);
+    var plug = p ? ' / ' + esc(p) + ' (inferred)' : '';
     return best + ' A (known)' + plug;
   }
 

@@ -5,18 +5,11 @@ from datetime import date
 
 from plugcamper.chargers import nearby_chargers
 from plugcamper.client import Blocked, Client
-from plugcamper.details import sample_site_details
-from plugcamper.index import index_campground
+from plugcamper.campsites import fetch_campsites
 from plugcamper.limiter import DailyCapReached, Limiter
 from plugcamper.ridb import list_campgrounds
 
-STAGES = ("enumerate", "index", "details", "chargers")
-
-
-def month_start(today):
-    m = today.month + 2
-    year, month = today.year + (m - 1) // 12, (m - 1) % 12 + 1
-    return f"{year:04d}-{month:02d}-01"
+STAGES = ("enumerate", "campsites", "chargers")
 
 
 def _load(path):
@@ -50,26 +43,19 @@ def run(data_dir, client, today, stages=STAGES):
     data["generated"] = today.isoformat()
     try:
         if "enumerate" in stages and not data["enumerated"]:
-            data["campgrounds"] = [dict(c, types=None, electric_sites=0, site_ids_by_loop={},
+            data["campgrounds"] = [dict(c, types=None, electric_sites=0, amps_counts={},
                                         sites=[], chargers=[], stages_done=[])
                                    for c in list_campgrounds(client)]
             data["enumerated"] = True
             _save(path, data)
-        if "index" in stages:
+        if "campsites" in stages:
             for c in data["campgrounds"]:
-                if "index" in c["stages_done"]:
+                if "campsites" in c["stages_done"]:
                     continue
-                r = index_campground(client, c["id"], month_start(today))
+                r = fetch_campsites(client, c["id"])
                 c.update(types=r["types"], electric_sites=r["electric_sites"],
-                         site_ids_by_loop=r["site_ids_by_loop"])
-                c["stages_done"].append("index")
-                _save(path, data)
-        if "details" in stages:
-            for c in data["campgrounds"]:
-                if "details" in c["stages_done"] or c["electric_sites"] == 0:
-                    continue
-                c["sites"] = sample_site_details(client, c["site_ids_by_loop"])
-                c["stages_done"].append("details")
+                         amps_counts=r["amps_counts"], sites=r["sites"])
+                c["stages_done"].append("campsites")
                 _save(path, data)
         if "chargers" in stages:
             for c in data["campgrounds"]:
@@ -89,12 +75,20 @@ def run(data_dir, client, today, stages=STAGES):
     return {"stopped": None, "campgrounds": len(data["campgrounds"])}
 
 
-def main():
+def parse_args(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data")
-    args = ap.parse_args()
+    ap.add_argument("--min-interval", type=float, default=5.0)
+    ap.add_argument("--daily-cap", type=int, default=300)
+    return ap.parse_args(argv)
+
+
+def main():
+    args = parse_args()
     os.makedirs(args.data, exist_ok=True)
-    client = Client(os.path.join(args.data, "cache"), Limiter(os.path.join(args.data, "state.json")))
+    limiter = Limiter(os.path.join(args.data, "state.json"),
+                      min_interval=args.min_interval, daily_cap=args.daily_cap)
+    client = Client(os.path.join(args.data, "cache"), limiter)
     print(run(args.data, client, date.today()))
 
 
