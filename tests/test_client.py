@@ -73,3 +73,17 @@ def test_default_user_agent_header_sent(tmp_path):
     req = op.seen[0]
     assert req.get_header("User-agent") == "Mozilla/5.0 (personal research)"
     assert req.get_header("Apikey") == "k"
+
+
+def test_block_is_recorded_on_limiter(tmp_path):
+    class L(FakeLimiter):
+        blocked = 0
+
+        def record_block(self):
+            self.blocked += 1
+
+    lim = L()
+    c = Client(str(tmp_path), lim, opener=opener_http(429))
+    with pytest.raises(Blocked):
+        c.get_json("http://x/1")
+    assert lim.blocked == 1

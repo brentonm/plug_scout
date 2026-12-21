@@ -23,17 +23,24 @@ class Limiter:
         try:
             with open(self.state_path) as f:
                 s = json.load(f)
-            return s["date"], int(s["count"])
+            return s["date"], int(s["count"]), s.get("blocked_date")
         except (OSError, ValueError, KeyError, TypeError):
-            return None, 0
+            return None, 0, None
 
-    def _save(self, day, count):
+    def _save(self, day, count, blocked_date=None):
         with open(self.state_path, "w") as f:
-            json.dump({"date": day, "count": count}, f)
+            json.dump({"date": day, "count": count, "blocked_date": blocked_date}, f)
+
+    def record_block(self):
+        day = self.today()
+        saved_day, count, _ = self._load()
+        self._save(day, count if saved_day == day else 0, blocked_date=day)
 
     def wait(self):
         day = self.today()
-        saved_day, count = self._load()
+        saved_day, count, blocked_date = self._load()
+        if blocked_date == day:
+            raise DailyCapReached(f"blocked earlier on {day}; resume tomorrow")
         if saved_day != day:
             count = 0
         if count >= self.daily_cap:

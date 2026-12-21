@@ -60,3 +60,17 @@ def test_corrupt_state_file_starts_fresh(tmp_path):
     (tmp_path / "state.json").write_text("{not json")
     ft = FakeTime()
     make(tmp_path, ft).wait()
+
+
+def test_block_persists_until_next_day(tmp_path):
+    ft = FakeTime()
+    day = {"d": "2026-12-21"}
+    path = str(tmp_path / "state.json")
+    lim = Limiter(path, clock=ft.clock, sleep=ft.sleep, today=lambda: day["d"])
+    lim.wait()
+    lim.record_block()
+    again = Limiter(path, clock=ft.clock, sleep=ft.sleep, today=lambda: day["d"])
+    with pytest.raises(DailyCapReached):
+        again.wait()
+    day["d"] = "2026-12-22"
+    again.wait()

@@ -33,6 +33,9 @@ class Client:
                 body = resp.read()
         except urllib.error.HTTPError as e:
             if e.code in (403, 429):
+                record = getattr(self.limiter, "record_block", None)
+                if record:
+                    record()
                 raise Blocked(f"HTTP {e.code} for {url}")
             raise RuntimeError(f"HTTP {e.code} for {url}")
         data = json.loads(body)
