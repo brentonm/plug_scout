@@ -1,0 +1,5 @@
+.superpowers/
+__pycache__/
+.pytest_cache/
+data/cache/
+data/state.json
