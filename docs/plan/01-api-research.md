@@ -32,6 +32,9 @@ Not the official RIDB API. These are the endpoints the website itself uses. They
 - Availability call is per campground per month, so searching many campgrounds means many calls. Needs caching and polite rate limiting.
 
 ## Official RIDB (ridb.recreation.gov)
+**Terms (quoted by the user, 2026-12-21):** no need to contact Recreation.gov before incorporating RIDB data. In exchange, they encourage a link to Recreation.gov and credit, such as "data source: ridb.recreation.gov". Product requirement: show that credit and link wherever RIDB data appears.
+This covers RIDB only. Terms for the unofficial `/api/camps/...` endpoints (availability and per-site attributes) are still unchecked.
+
 Requires a free API key. Not tested. Provides facility metadata, not live availability as far as I know.
 
 ## Open Charge Map and NREL AFDC
@@ -74,4 +77,4 @@ The unofficial Recreation.gov data answers most of the core campsite power quest
 1. Find a complete way to enumerate California campgrounds with electric sites (RIDB needs a key).
 2. Get free keys: RIDB, Open Charge Map, NREL.
 3. Retry Overpass later.
-4. Review Recreation.gov terms of service.
+4. Review Recreation.gov terms of service for the unofficial `/api/camps/...` endpoints (RIDB terms are covered above).
