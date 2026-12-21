@@ -31,6 +31,28 @@ Not the official RIDB API. These are the endpoints the website itself uses. They
 - Whether EV charging is permitted at a given electric site is not a field. Policy is likely in rules text.
 - Availability call is per campground per month, so searching many campgrounds means many calls. Needs caching and polite rate limiting.
 
+## Recreation.gov Terms of Service (read 2026-12-21)
+Sources: Terms of Service (help.recreation.gov, KB0012294, updated about 9 months before reading) and the Data Access page (recreation.gov/use-our-data). Plain-language reading, not legal advice.
+
+**Permissive (RIDB / data reuse):** federal recreation data is free to use, no need to contact them, and they ask for a link and credit.
+
+**Restrictive (the website's own endpoints):**
+- Code of Conduct bars accessing "the Sites by any means other than through the Sites' interface". The unofficial `/api/camps/...` endpoints are not a documented public interface.
+- Bars automated means (bots, scripts) that send more requests than a human could reasonably make in the same time, and any "unreasonable or disproportionately large load".
+- The Bot Policy lets them block or rate-limit automated access at any time without notice, and names "unauthorized data scraping" and "collection of information without explicit permission" as prohibited.
+- Bars using the Sites' software commercially, or combining or integrating the Sites in a service of your own, without written consent from Recreation One Stop and its contractor.
+- The terms can change at any time.
+
+**Research disclosure:** this research made roughly 150 to 200 requests to the unofficial endpoints, throttled to about one per second. That is likely more than a human would send. No more testing of these endpoints until a decision is made.
+
+### Consequence for live availability
+Calling the unofficial availability endpoints from the app is a real terms-of-service risk, and probably not allowed for a service others use. The app could be blocked at any time. The per-site `electric_hookup` data comes from the same unofficial endpoints, so it carries the same risk. Static campground data from RIDB does not.
+
+Options (decision pending):
+1. RIDB for static data, plus deep links into Recreation.gov for availability (prefilled campground and dates). Safe, but no in-app availability.
+2. Ask Recreation One Stop for written permission or partner access to availability and per-site data, and build on RIDB meanwhile.
+3. Build availability on the unofficial endpoints for personal use only, at human-scale request rates, accepting that it may break or be blocked.
+
 ## Official RIDB (ridb.recreation.gov)
 **Terms (quoted by the user, 2026-12-21):** no need to contact Recreation.gov before incorporating RIDB data. In exchange, they encourage a link to Recreation.gov and credit, such as "data source: ridb.recreation.gov". Product requirement: show that credit and link wherever RIDB data appears.
 This covers RIDB only. Terms for the unofficial `/api/camps/...` endpoints (availability and per-site attributes) are still unchecked.
@@ -77,4 +99,5 @@ The unofficial Recreation.gov data answers most of the core campsite power quest
 1. Find a complete way to enumerate California campgrounds with electric sites (RIDB needs a key).
 2. Get free keys: RIDB, Open Charge Map, NREL.
 3. Retry Overpass later.
-4. Review Recreation.gov terms of service for the unofficial `/api/camps/...` endpoints (RIDB terms are covered above).
+4. Decide the availability approach (see Recreation.gov Terms of Service above).
+5. Check what RIDB exposes for campsites (it may include electric hookup details), since that is the safe source.
