@@ -46,7 +46,8 @@ Open question: licensing and rate limits for each.
 2. Platform: web app, mobile, or both?
 3. Is crowdsourcing in scope for v1?
 4. Does the user's own vehicle profile (battery, efficiency, charge port, adapters) feed range math?
-5. Booking: link out to Recreation.gov and others, or never touch booking?
+5. ~~Booking: link out only, or live availability?~~ Decided: live availability is in scope (see decision log). Open: which booking systems, and does the app book or link out to book?
+6. Availability access: official RIDB data does not expose live availability as far as I know. Availability likely means unofficial endpoints or partner access, with terms-of-service and stability risk. Verify in the research chunk.
 
 ## 7. Work chunks (proposed order)
 1. Data source research and verification (what each API really returns)
@@ -60,4 +61,5 @@ Open question: licensing and rate limits for each.
 
 ## 8. Decision log
 - 2026-12-21: Primary use case is picking a campsite to book.
+- 2026-12-21: Live site availability is in scope, alongside EV charging info.
 - 2026-12-21: Plan lives in Obsidian; copy kept in repo at `docs/plan/` until a vault connection exists.
