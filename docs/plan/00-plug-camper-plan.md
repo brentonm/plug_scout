@@ -63,4 +63,5 @@ Open question: licensing and rate limits for each.
 - 2026-12-21: Primary use case is picking a campsite to book.
 - 2026-12-21: Live site availability is in scope, alongside EV charging info.
 - 2026-12-21: Phase 1 = Recreation.gov sites. Phase 2 = California state region.
+- 2026-12-21: Availability and per-site power use the unofficial Recreation.gov endpoints, for personal use only, at human-scale request rates with caching. User chose this knowing the terms-of-service risk (see 01-api-research.md). Not for sharing or commercial use without written permission.
 - 2026-12-21: Plan lives in Obsidian; copy kept in repo at `docs/plan/` until a vault connection exists.
