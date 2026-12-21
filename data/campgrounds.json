@@ -11,11 +11,11 @@
     "TENT ONLY NONELECTRIC": 90
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -24,14 +24,15 @@
    "lat": 39.8997222,
    "lng": -120.1866667,
    "types": {
-    "STANDARD NONELECTRIC": 38
+    "STANDARD NONELECTRIC": 38,
+    "MANAGEMENT": 27
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -43,11 +44,11 @@
     "STANDARD NONELECTRIC": 39
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -59,11 +60,11 @@
     "GROUP EQUESTRIAN": 1
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -71,13 +72,15 @@
    "name": "MARINERS POINT GROUP CAMPGROUND",
    "lat": 40.7524833,
    "lng": -122.2536083,
-   "types": {},
+   "types": {
+    "MANAGEMENT": 2
+   },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -89,11 +92,11 @@
     "GROUP STANDARD NONELECTRIC": 1
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -105,11 +108,11 @@
     "GROUP TENT ONLY AREA NONELECTRIC": 1
    },
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": [
-    "index"
+    "campsites"
    ]
   },
   {
@@ -117,252 +120,180 @@
    "name": "POTWISHA CAMPGROUND",
    "lat": 36.5174444,
    "lng": -118.800375,
-   "types": {
-    "STANDARD NONELECTRIC": 34,
-    "TENT ONLY NONELECTRIC": 3
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232818",
    "name": "Rock Creek (Sierra National Forest, CA)",
    "lat": 37.2911111,
    "lng": -119.3594444,
-   "types": {
-    "STANDARD NONELECTRIC": 6
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232045",
    "name": "FORBES CREEK",
    "lat": 39.1311111,
    "lng": -120.7819444,
-   "types": {
-    "GROUP STANDARD NONELECTRIC": 2
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "233129",
    "name": "POMO DAY USE AREA",
    "lat": 39.2355556,
    "lng": -123.1830556,
-   "types": {
-    "GROUP PICNIC AREA": 3
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "233993",
    "name": "FISHERMANS GROUP",
    "lat": 34.2467083,
    "lng": -117.1108222,
-   "types": {
-    "GROUP WALK TO": 4
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232869",
    "name": "COLD CREEK",
    "lat": 39.5427778,
    "lng": -120.3147222,
-   "types": {
-    "STANDARD NONELECTRIC": 10,
-    "WALK TO": 3
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232889",
    "name": "CAMP THREE CAMPGROUND",
    "lat": 35.809269,
    "lng": -118.453606,
-   "types": {
-    "GROUP STANDARD NONELECTRIC": 3,
-    "STANDARD NONELECTRIC": 48,
-    "WALK TO": 1
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232806",
    "name": "VERMILLION",
    "lat": 37.377661,
    "lng": -119.013861,
-   "types": {
-    "TENT ONLY NONELECTRIC": 30
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232498",
    "name": "SANTA CRUZ ISLAND SCORPION",
    "lat": 34.0482444,
    "lng": -119.5615972,
-   "types": {
-    "TENT ONLY NONELECTRIC": 25,
-    "GROUP TENT ONLY AREA NONELECTRIC": 6
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "233839",
    "name": "DIRT FLAT",
    "lat": 37.668233,
    "lng": -119.839488,
-   "types": {
-    "TENT ONLY NONELECTRIC": 2
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "234001",
    "name": "LOS PRIETOS",
    "lat": 34.5416667,
    "lng": -119.8091667,
-   "types": {
-    "STANDARD NONELECTRIC": 29,
-    "TENT ONLY NONELECTRIC": 8
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "234224",
    "name": "POSO GUARD STATION CABIN",
    "lat": 35.807692,
    "lng": -118.643928,
-   "types": {
-    "CABIN ELECTRIC": 1
-   },
-   "electric_sites": 1,
-   "site_ids_by_loop": {
-    "AREA POSO GUARD STATION CABIN": [
-     "82859"
-    ]
-   },
+   "types": null,
+   "electric_sites": 0,
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232302",
    "name": "RED FIR",
    "lat": 39.0022222,
    "lng": -120.3125,
-   "types": {
-    "GROUP TENT ONLY AREA NONELECTRIC": 1
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232117",
    "name": "TRUMBULL LAKE",
    "lat": 38.0505556,
    "lng": -119.2572222,
-   "types": {
-    "STANDARD NONELECTRIC": 29,
-    "RV NONELECTRIC": 1
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "232049",
    "name": "GERLE CREEK",
    "lat": 38.975,
    "lng": -120.3916667,
-   "types": {
-    "TENT ONLY NONELECTRIC": 31,
-    "STANDARD NONELECTRIC": 19
-   },
+   "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
-   "stages_done": [
-    "index"
-   ]
+   "stages_done": []
   },
   {
    "id": "233404",
@@ -371,7 +302,7 @@
    "lng": -119.006422,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -383,7 +314,7 @@
    "lng": -118.1514722,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -395,7 +326,7 @@
    "lng": -119.089523,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -407,7 +338,7 @@
    "lng": -120.2352056,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -419,7 +350,7 @@
    "lng": -119.3175,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -431,7 +362,7 @@
    "lng": -119.3677889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -443,7 +374,7 @@
    "lng": -117.100292,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -455,7 +386,7 @@
    "lng": -120.7922222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -467,7 +398,7 @@
    "lng": -119.089523,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -479,7 +410,7 @@
    "lng": -121.2958333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -491,7 +422,7 @@
    "lng": -116.785641,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -503,7 +434,7 @@
    "lng": -116.882146,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -515,7 +446,7 @@
    "lng": -119.0298917,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -527,7 +458,7 @@
    "lng": -120.244858,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -539,7 +470,7 @@
    "lng": -119.586071,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -551,7 +482,7 @@
    "lng": -120.6027778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -563,7 +494,7 @@
    "lng": -120.162514,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -575,7 +506,7 @@
    "lng": -118.1848056,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -587,7 +518,7 @@
    "lng": -119.8202778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -599,7 +530,7 @@
    "lng": -120.325,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -611,7 +542,7 @@
    "lng": -119.7871667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -623,7 +554,7 @@
    "lng": -120.5783333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -635,7 +566,7 @@
    "lng": -119.3522222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -647,7 +578,7 @@
    "lng": -123.0,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -659,7 +590,7 @@
    "lng": -120.1763889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -671,7 +602,7 @@
    "lng": -118.99679,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -683,7 +614,7 @@
    "lng": -118.490765,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -695,7 +626,7 @@
    "lng": -119.9875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -707,7 +638,7 @@
    "lng": -119.5666667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -719,7 +650,7 @@
    "lng": -118.599674,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -731,7 +662,7 @@
    "lng": -119.118977,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -743,7 +674,7 @@
    "lng": -122.911,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -755,7 +686,7 @@
    "lng": -122.2040694,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -767,7 +698,7 @@
    "lng": -122.8113889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -779,7 +710,7 @@
    "lng": -118.42702,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -791,7 +722,7 @@
    "lng": -118.9617861,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -803,7 +734,7 @@
    "lng": -122.4240846,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -815,7 +746,7 @@
    "lng": -116.880603,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -827,7 +758,7 @@
    "lng": -116.971633,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -839,7 +770,7 @@
    "lng": -119.1224377,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -851,7 +782,7 @@
    "lng": -116.970668,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -863,7 +794,7 @@
    "lng": -120.4375,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -875,7 +806,7 @@
    "lng": -118.7847222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -887,7 +818,7 @@
    "lng": -116.785641,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -899,7 +830,7 @@
    "lng": -116.874553,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -911,7 +842,7 @@
    "lng": -117.214257,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -923,7 +854,7 @@
    "lng": -116.781601,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -935,7 +866,7 @@
    "lng": -118.6652778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -947,7 +878,7 @@
    "lng": -122.12339,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -959,7 +890,7 @@
    "lng": -118.7625972,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -971,7 +902,7 @@
    "lng": -119.074118,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -983,7 +914,7 @@
    "lng": -119.875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -995,7 +926,7 @@
    "lng": -121.3052778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1007,7 +938,7 @@
    "lng": -119.563577,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1019,7 +950,7 @@
    "lng": -119.27231,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1031,7 +962,7 @@
    "lng": -120.9644444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1043,7 +974,7 @@
    "lng": -120.786486,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1055,7 +986,7 @@
    "lng": -123.9305556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1067,7 +998,7 @@
    "lng": -119.8875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1079,7 +1010,7 @@
    "lng": -120.4105556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1091,7 +1022,7 @@
    "lng": -116.974157,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1103,7 +1034,7 @@
    "lng": -120.9875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1115,7 +1046,7 @@
    "lng": -119.665,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1127,7 +1058,7 @@
    "lng": -120.2347222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1139,7 +1070,7 @@
    "lng": -118.4222222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1151,7 +1082,7 @@
    "lng": -119.3041667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1163,7 +1094,7 @@
    "lng": -118.7166667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1175,7 +1106,7 @@
    "lng": -119.083375,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1187,7 +1118,7 @@
    "lng": -119.9830556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1199,7 +1130,7 @@
    "lng": -122.9991667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1211,7 +1142,7 @@
    "lng": -116.716847,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1223,7 +1154,7 @@
    "lng": -119.8611111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1235,7 +1166,7 @@
    "lng": -117.013193,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1247,7 +1178,7 @@
    "lng": -120.658122,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1259,7 +1190,7 @@
    "lng": -120.402133,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1271,7 +1202,7 @@
    "lng": -120.6119444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1283,7 +1214,7 @@
    "lng": -120.3588889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1295,7 +1226,7 @@
    "lng": -122.6708333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1307,7 +1238,7 @@
    "lng": -119.170252,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1319,7 +1250,7 @@
    "lng": -120.3974611,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1331,7 +1262,7 @@
    "lng": -116.7319444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1343,7 +1274,7 @@
    "lng": -119.00664,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1355,7 +1286,7 @@
    "lng": -120.6172222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1367,7 +1298,7 @@
    "lng": -119.2736111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1379,7 +1310,7 @@
    "lng": -120.2036111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1391,7 +1322,7 @@
    "lng": -119.95154,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1403,7 +1334,7 @@
    "lng": -122.5808333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1415,7 +1346,7 @@
    "lng": -118.486713,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1427,7 +1358,7 @@
    "lng": -117.4602778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1439,7 +1370,7 @@
    "lng": -118.835,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1451,7 +1382,7 @@
    "lng": -120.4,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1463,7 +1394,7 @@
    "lng": -116.864235,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1475,7 +1406,7 @@
    "lng": -120.0486111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1487,7 +1418,7 @@
    "lng": -119.157025,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1499,7 +1430,7 @@
    "lng": -118.543681,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1511,7 +1442,7 @@
    "lng": -120.5916667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1523,7 +1454,7 @@
    "lng": -120.9530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1535,7 +1466,7 @@
    "lng": -123.390821,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1547,7 +1478,7 @@
    "lng": -116.862455,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1559,7 +1490,7 @@
    "lng": -120.5104944,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1571,7 +1502,7 @@
    "lng": -119.9169444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1583,7 +1514,7 @@
    "lng": -122.3775,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1595,7 +1526,7 @@
    "lng": -122.2625,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1607,7 +1538,7 @@
    "lng": -116.4825,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1619,7 +1550,7 @@
    "lng": -115.825,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1631,7 +1562,7 @@
    "lng": -118.4338889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1643,7 +1574,7 @@
    "lng": -122.9152778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1655,7 +1586,7 @@
    "lng": -120.4622222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1667,7 +1598,7 @@
    "lng": -122.9169444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1679,7 +1610,7 @@
    "lng": -120.7997222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1691,7 +1622,7 @@
    "lng": -121.4455556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1703,7 +1634,7 @@
    "lng": -120.5952778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1715,7 +1646,7 @@
    "lng": -120.1163889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1727,7 +1658,7 @@
    "lng": -120.4238889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1739,7 +1670,7 @@
    "lng": -118.582024,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1751,7 +1682,7 @@
    "lng": -118.996669,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1763,7 +1694,7 @@
    "lng": -122.3668389,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1775,7 +1706,7 @@
    "lng": -122.9209889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1787,7 +1718,7 @@
    "lng": -122.2533333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1799,7 +1730,7 @@
    "lng": -122.7691667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1811,7 +1742,7 @@
    "lng": -118.7666667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1823,7 +1754,7 @@
    "lng": -120.4236833,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1835,7 +1766,7 @@
    "lng": -118.456501,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1847,7 +1778,7 @@
    "lng": -119.075254,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1859,7 +1790,7 @@
    "lng": -122.3458333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1871,7 +1802,7 @@
    "lng": -116.0625,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1883,7 +1814,7 @@
    "lng": -120.275,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1895,7 +1826,7 @@
    "lng": -119.6197222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1907,7 +1838,7 @@
    "lng": -120.8387833,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1919,7 +1850,7 @@
    "lng": -116.7377778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1931,7 +1862,7 @@
    "lng": -118.838729,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1943,7 +1874,7 @@
    "lng": -120.5875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1955,7 +1886,7 @@
    "lng": -123.4030556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1967,7 +1898,7 @@
    "lng": -121.5855694,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1979,7 +1910,7 @@
    "lng": -118.5683333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -1991,7 +1922,7 @@
    "lng": -119.36,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2003,7 +1934,7 @@
    "lng": -123.053517,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2015,7 +1946,7 @@
    "lng": -121.1677778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2027,7 +1958,7 @@
    "lng": -120.2311111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2039,7 +1970,7 @@
    "lng": -120.8136111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2051,7 +1982,7 @@
    "lng": -118.2297778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2063,7 +1994,7 @@
    "lng": -123.74,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2075,7 +2006,7 @@
    "lng": -118.938083,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2087,7 +2018,7 @@
    "lng": -118.295,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2099,7 +2030,7 @@
    "lng": -119.57993,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2111,7 +2042,7 @@
    "lng": -118.618891,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2123,7 +2054,7 @@
    "lng": -116.861995,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2135,7 +2066,7 @@
    "lng": -120.39,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2147,7 +2078,7 @@
    "lng": -122.2356194,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2159,7 +2090,7 @@
    "lng": -118.7119444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2171,7 +2102,7 @@
    "lng": -122.2530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2183,7 +2114,7 @@
    "lng": -117.168046,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2195,7 +2126,7 @@
    "lng": -122.8502778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2207,7 +2138,7 @@
    "lng": -121.5638889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2219,7 +2150,7 @@
    "lng": -122.2819444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2231,7 +2162,7 @@
    "lng": -123.4672222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2243,7 +2174,7 @@
    "lng": -122.2530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2255,7 +2186,7 @@
    "lng": -121.6597222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2267,7 +2198,7 @@
    "lng": -120.4725,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2279,7 +2210,7 @@
    "lng": -116.771205,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2291,7 +2222,7 @@
    "lng": null,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2303,7 +2234,7 @@
    "lng": -122.36815,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2315,7 +2246,7 @@
    "lng": -122.5516667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2327,7 +2258,7 @@
    "lng": -120.846651,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2339,7 +2270,7 @@
    "lng": -120.4825,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2351,7 +2282,7 @@
    "lng": -118.543681,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2363,7 +2294,7 @@
    "lng": -120.33,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2375,7 +2306,7 @@
    "lng": -123.0563889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2387,7 +2318,7 @@
    "lng": -119.8362,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2399,7 +2330,7 @@
    "lng": -120.046995,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2411,7 +2342,7 @@
    "lng": -122.8480556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2423,7 +2354,7 @@
    "lng": -119.3175,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2435,7 +2366,7 @@
    "lng": -121.3052778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2447,7 +2378,7 @@
    "lng": -118.450008,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2459,7 +2390,7 @@
    "lng": -119.356135,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2471,7 +2402,7 @@
    "lng": -118.961393,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2483,7 +2414,7 @@
    "lng": -120.8136111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2495,7 +2426,7 @@
    "lng": -116.4547222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2507,7 +2438,7 @@
    "lng": -116.7913694,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2519,7 +2450,7 @@
    "lng": -120.9530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2531,7 +2462,7 @@
    "lng": -116.8786111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2543,7 +2474,7 @@
    "lng": -123.6583333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2555,7 +2486,7 @@
    "lng": -116.9708333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2567,7 +2498,7 @@
    "lng": -120.2091667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2579,7 +2510,7 @@
    "lng": -116.1180556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2591,7 +2522,7 @@
    "lng": -120.105,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2603,7 +2534,7 @@
    "lng": -118.55,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2615,7 +2546,7 @@
    "lng": -122.2530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2627,7 +2558,7 @@
    "lng": -119.7538889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2639,7 +2570,7 @@
    "lng": -119.177922,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2651,7 +2582,7 @@
    "lng": -118.593868,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2663,7 +2594,7 @@
    "lng": -120.024175,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2675,7 +2606,7 @@
    "lng": -119.547104,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2687,7 +2618,7 @@
    "lng": -118.3455556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2699,7 +2630,7 @@
    "lng": -120.8030556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2711,7 +2642,7 @@
    "lng": -122.8188889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2723,7 +2654,7 @@
    "lng": -121.465,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2735,7 +2666,7 @@
    "lng": -118.937878,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2747,7 +2678,7 @@
    "lng": -120.155411,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2759,7 +2690,7 @@
    "lng": -118.459378,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2771,7 +2702,7 @@
    "lng": -116.3891667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2783,7 +2714,7 @@
    "lng": -122.2177778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2795,7 +2726,7 @@
    "lng": -123.8466667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2807,7 +2738,7 @@
    "lng": -116.3891667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2819,7 +2750,7 @@
    "lng": -117.086627,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2831,7 +2762,7 @@
    "lng": -118.7175,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2843,7 +2774,7 @@
    "lng": -122.198355539,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2855,7 +2786,7 @@
    "lng": -121.2958333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2867,7 +2798,7 @@
    "lng": -119.228892,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2879,7 +2810,7 @@
    "lng": -121.425,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2891,7 +2822,7 @@
    "lng": -118.7390139,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2903,7 +2834,7 @@
    "lng": -122.5313889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2915,7 +2846,7 @@
    "lng": -120.3163889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2927,7 +2858,7 @@
    "lng": -122.5941667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2939,7 +2870,7 @@
    "lng": -118.6641667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2951,7 +2882,7 @@
    "lng": -119.0166667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2963,7 +2894,7 @@
    "lng": -119.9972222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2975,7 +2906,7 @@
    "lng": -120.4041667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2987,7 +2918,7 @@
    "lng": -120.3490889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -2999,7 +2930,7 @@
    "lng": -119.7911111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3011,7 +2942,7 @@
    "lng": -116.782637,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3023,7 +2954,7 @@
    "lng": -119.2761111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3035,7 +2966,7 @@
    "lng": -116.4463889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3047,7 +2978,7 @@
    "lng": -120.0786111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3059,7 +2990,7 @@
    "lng": -118.7666667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3071,7 +3002,7 @@
    "lng": -119.074699,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3083,7 +3014,7 @@
    "lng": -116.4555556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3095,7 +3026,7 @@
    "lng": -118.9647222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3107,7 +3038,7 @@
    "lng": -120.416891,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3119,7 +3050,7 @@
    "lng": -121.3052778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3131,7 +3062,7 @@
    "lng": -118.471121,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3143,7 +3074,7 @@
    "lng": -122.2408333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3155,7 +3086,7 @@
    "lng": -123.1659333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3167,7 +3098,7 @@
    "lng": -118.832783,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3179,7 +3110,7 @@
    "lng": -120.0736111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3191,7 +3122,7 @@
    "lng": -116.433167,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3203,7 +3134,7 @@
    "lng": -120.405,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3215,7 +3146,7 @@
    "lng": -118.8102778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3227,7 +3158,7 @@
    "lng": -122.5530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3239,7 +3170,7 @@
    "lng": -122.7658139,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3251,7 +3182,7 @@
    "lng": -122.5825,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3263,7 +3194,7 @@
    "lng": -118.6791667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3275,7 +3206,7 @@
    "lng": -117.013057,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3287,7 +3218,7 @@
    "lng": -118.458108,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3299,7 +3230,7 @@
    "lng": -119.2936111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3311,7 +3242,7 @@
    "lng": -116.4161111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3323,7 +3254,7 @@
    "lng": -119.537357,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3335,7 +3266,7 @@
    "lng": -118.7390139,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3347,7 +3278,7 @@
    "lng": -118.832814,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3359,7 +3290,7 @@
    "lng": -119.32,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3371,7 +3302,7 @@
    "lng": -121.1411111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3383,7 +3314,7 @@
    "lng": -122.23488,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3395,7 +3326,7 @@
    "lng": -120.4091667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3407,7 +3338,7 @@
    "lng": -120.3916667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3419,7 +3350,7 @@
    "lng": -118.6719444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3431,7 +3362,7 @@
    "lng": -119.31235,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3443,7 +3374,7 @@
    "lng": -118.9372222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3455,7 +3386,7 @@
    "lng": -118.529933,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3467,7 +3398,7 @@
    "lng": -119.178783,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3479,7 +3410,7 @@
    "lng": -122.3528472,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3491,7 +3422,7 @@
    "lng": -120.202597,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3503,7 +3434,7 @@
    "lng": -118.9547222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3515,7 +3446,7 @@
    "lng": -122.7716667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3527,7 +3458,7 @@
    "lng": -122.8472222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3539,7 +3470,7 @@
    "lng": -121.4236111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3551,7 +3482,7 @@
    "lng": -122.2375,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3563,7 +3494,7 @@
    "lng": -120.2188889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3575,7 +3506,7 @@
    "lng": -116.911628,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3587,7 +3518,7 @@
    "lng": -123.8888889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3599,7 +3530,7 @@
    "lng": -119.5655556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3611,7 +3542,7 @@
    "lng": -119.325,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3623,7 +3554,7 @@
    "lng": -120.6577778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3635,7 +3566,7 @@
    "lng": -122.6533333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3647,7 +3578,7 @@
    "lng": -118.66413,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3659,7 +3590,7 @@
    "lng": -120.15866,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3671,7 +3602,7 @@
    "lng": -119.333142,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3683,7 +3614,7 @@
    "lng": -119.8658333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3695,7 +3626,7 @@
    "lng": -118.962521,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3707,7 +3638,7 @@
    "lng": -123.4513889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3719,7 +3650,7 @@
    "lng": -119.541463,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3731,7 +3662,7 @@
    "lng": -118.948403,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3743,7 +3674,7 @@
    "lng": -120.4661111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3755,7 +3686,7 @@
    "lng": -118.4325,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3767,7 +3698,7 @@
    "lng": -116.8677778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3779,7 +3710,7 @@
    "lng": -123.3169444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3791,7 +3722,7 @@
    "lng": -119.2769444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3803,7 +3734,7 @@
    "lng": -117.7233333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3815,7 +3746,7 @@
    "lng": -115.825,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3827,7 +3758,7 @@
    "lng": -120.651718,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3839,7 +3770,7 @@
    "lng": -118.7069444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3851,7 +3782,7 @@
    "lng": -120.6447222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3863,7 +3794,7 @@
    "lng": -122.2480556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3875,7 +3806,7 @@
    "lng": -116.9445452,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3887,7 +3818,7 @@
    "lng": -119.018939,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3899,7 +3830,7 @@
    "lng": -123.0205556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3911,7 +3842,7 @@
    "lng": -118.6662504,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3923,7 +3854,7 @@
    "lng": -119.6323095,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3935,7 +3866,7 @@
    "lng": -119.227043,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3947,7 +3878,7 @@
    "lng": -120.9530556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3959,7 +3890,7 @@
    "lng": -118.460662,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3971,7 +3902,7 @@
    "lng": -120.1878556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3983,7 +3914,7 @@
    "lng": -117.043617,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -3995,7 +3926,7 @@
    "lng": -118.1830556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4007,7 +3938,7 @@
    "lng": -119.930125,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4019,7 +3950,7 @@
    "lng": -118.0177778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4031,7 +3962,7 @@
    "lng": -119.8127778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4043,7 +3974,7 @@
    "lng": -120.121623,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4055,7 +3986,7 @@
    "lng": -119.126491,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4067,7 +3998,7 @@
    "lng": -122.8042861,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4079,7 +4010,7 @@
    "lng": -119.57003,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4091,7 +4022,7 @@
    "lng": -121.0730556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4103,7 +4034,7 @@
    "lng": -116.810463,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4115,7 +4046,7 @@
    "lng": -118.618569,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4127,7 +4058,7 @@
    "lng": -118.8097222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4139,7 +4070,7 @@
    "lng": -119.8946111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4151,7 +4082,7 @@
    "lng": -121.5166667,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4163,7 +4094,7 @@
    "lng": -119.8444444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4175,7 +4106,7 @@
    "lng": -123.5208333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4187,7 +4118,7 @@
    "lng": -119.6602778,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4199,7 +4130,7 @@
    "lng": -116.88,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4211,7 +4142,7 @@
    "lng": -120.32,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4223,7 +4154,7 @@
    "lng": -116.7538889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4235,7 +4166,7 @@
    "lng": -116.4408333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4247,7 +4178,7 @@
    "lng": -119.177384,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4259,7 +4190,7 @@
    "lng": -118.5933333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4271,7 +4202,7 @@
    "lng": -120.4769444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4283,7 +4214,7 @@
    "lng": -119.544476,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4295,7 +4226,7 @@
    "lng": -122.659884,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4307,7 +4238,7 @@
    "lng": -120.095702,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4319,7 +4250,7 @@
    "lng": -120.515565,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4331,7 +4262,7 @@
    "lng": -120.9875,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4343,7 +4274,7 @@
    "lng": -122.8433333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4355,7 +4286,7 @@
    "lng": -119.547201,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4367,7 +4298,7 @@
    "lng": -117.063833,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4379,7 +4310,7 @@
    "lng": -120.156326,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4391,7 +4322,7 @@
    "lng": -121.9838889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4403,7 +4334,7 @@
    "lng": -116.8647222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4415,7 +4346,7 @@
    "lng": -120.172242,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4427,7 +4358,7 @@
    "lng": -120.3772222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4439,7 +4370,7 @@
    "lng": -119.8973611,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4451,7 +4382,7 @@
    "lng": -119.534606,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4463,7 +4394,7 @@
    "lng": -120.0896306,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4475,7 +4406,7 @@
    "lng": -118.8508333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4487,7 +4418,7 @@
    "lng": -119.543717,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4499,7 +4430,7 @@
    "lng": -123.3638889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4511,7 +4442,7 @@
    "lng": -122.3880556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4523,7 +4454,7 @@
    "lng": -123.0819444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4535,7 +4466,7 @@
    "lng": -118.965697,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4547,7 +4478,7 @@
    "lng": -116.918319,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4559,7 +4490,7 @@
    "lng": -120.237027,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4571,7 +4502,7 @@
    "lng": -118.958014,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4583,7 +4514,7 @@
    "lng": -121.4786111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4595,7 +4526,7 @@
    "lng": -120.4061111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4607,7 +4538,7 @@
    "lng": -118.48056,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4619,7 +4550,7 @@
    "lng": -116.868362,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4631,7 +4562,7 @@
    "lng": -119.3311111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4643,7 +4574,7 @@
    "lng": -118.7258,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4655,7 +4586,7 @@
    "lng": -118.842719,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4667,7 +4598,7 @@
    "lng": -120.0481472,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4679,7 +4610,7 @@
    "lng": -121.5638889,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4691,7 +4622,7 @@
    "lng": -119.3157278,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4703,7 +4634,7 @@
    "lng": -119.9686111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4715,7 +4646,7 @@
    "lng": -117.6894444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4727,7 +4658,7 @@
    "lng": -120.1055556,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4739,7 +4670,7 @@
    "lng": -120.8447222,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4751,7 +4682,7 @@
    "lng": -117.7294444,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4763,7 +4694,7 @@
    "lng": -122.2786111,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4775,7 +4706,7 @@
    "lng": -119.1604,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
@@ -4787,7 +4718,7 @@
    "lng": -120.0908333,
    "types": null,
    "electric_sites": 0,
-   "site_ids_by_loop": {},
+   "amps_counts": {},
    "sites": [],
    "chargers": [],
    "stages_done": []
