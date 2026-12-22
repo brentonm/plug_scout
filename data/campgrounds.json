@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "enumerated": true,
  "campgrounds": [
   {
@@ -8287,6 +8287,5100 @@
    "stages_done": [
     "campsites"
    ]
+  },
+  {
+   "id": "10192122",
+   "name": "Pinyon Flat Campground (San Bernardino, CA)",
+   "lat": 33.584877,
+   "lng": -116.456766,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10190967",
+   "name": "Santa Cruz Island Prisoners Harbor",
+   "lat": 34.0173444,
+   "lng": -119.6821139,
+   "types": {
+    "TENT ONLY NONELECTRIC": 6,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232336",
+   "name": "CRYSTAL LAKE",
+   "lat": 34.3255556,
+   "lng": -117.8372222,
+   "types": {
+    "STANDARD NONELECTRIC": 131,
+    "MANAGEMENT": 65
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10386807",
+   "name": "Chilao Campground - Little Pines Loop",
+   "lat": 34.3204207,
+   "lng": -118.0123391,
+   "types": {
+    "STANDARD NONELECTRIC": 43,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234554",
+   "name": "COULTER GROUP CAMPGROUND",
+   "lat": 34.3227778,
+   "lng": -118.0177778,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234555",
+   "name": "BANDIDO GROUP CAMPGROUND",
+   "lat": 34.3452778,
+   "lng": -118.0047222,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233732",
+   "name": "JACKSON FLATS",
+   "lat": 34.3608333,
+   "lng": -117.7991667,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192067",
+   "name": "Horse Springs Campground (San Bernardino, CA)",
+   "lat": 34.352222,
+   "lng": -117.068889,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10158400",
+   "name": "Applewhite Campground (CA)",
+   "lat": 34.259872,
+   "lng": -117.493328,
+   "types": {
+    "STANDARD NONELECTRIC": 42,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192037",
+   "name": "Dark Canyon Campground ",
+   "lat": 33.803978,
+   "lng": -116.732053,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232286",
+   "name": "PINEKNOT",
+   "lat": 34.235875,
+   "lng": -116.886078,
+   "types": {
+    "STANDARD NONELECTRIC": 47
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10053779",
+   "name": "Indian Cove Group",
+   "lat": 34.09302,
+   "lng": -116.15752,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 13
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10056207",
+   "name": "Ryan Campground",
+   "lat": 33.98314,
+   "lng": -116.15451,
+   "types": {
+    "STANDARD NONELECTRIC": 20,
+    "MANAGEMENT": 7,
+    "TENT ONLY NONELECTRIC": 10
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232472",
+   "name": "INDIAN COVE CAMPGROUND",
+   "lat": 34.12,
+   "lng": -116.1558333,
+   "types": {
+    "STANDARD NONELECTRIC": 52,
+    "TENT ONLY NONELECTRIC": 45,
+    "MANAGEMENT": 17
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10039922",
+   "name": "",
+   "lat": 34.7208,
+   "lng": -120.552,
+   "types": {},
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273871",
+   "name": "NIRA CAMPGROUND",
+   "lat": 34.7705,
+   "lng": -119.9375,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273817",
+   "name": "DAVY BROWN CAMPGROUND",
+   "lat": 34.7579,
+   "lng": -119.9518,
+   "types": {
+    "STANDARD NONELECTRIC": 13
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273879",
+   "name": "MT. FIGUEROA CAMPGROUND",
+   "lat": 34.7347,
+   "lng": -119.9861,
+   "types": {
+    "STANDARD NONELECTRIC": 34
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273873",
+   "name": "BALLINGER CAMPGROUND",
+   "lat": 34.8839,
+   "lng": -119.4452,
+   "types": {
+    "STANDARD NONELECTRIC": 13
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273877",
+   "name": "REYES CREEK CAMPGROUND",
+   "lat": 34.6812,
+   "lng": -119.3088,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1,
+    "STANDARD NONELECTRIC": 18,
+    "TENT ONLY NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273845",
+   "name": "ROSE VALLEY CAMPGROUND",
+   "lat": 34.5326,
+   "lng": -119.1824,
+   "types": {
+    "STANDARD NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273843",
+   "name": "PINE MOUNTAIN CAMPGROUND",
+   "lat": 34.6388,
+   "lng": -119.3269,
+   "types": {
+    "TENT ONLY NONELECTRIC": 7
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273844",
+   "name": "REYES PEAK CAMPGROUND",
+   "lat": 34.6381,
+   "lng": -119.3161,
+   "types": {
+    "TENT ONLY NONELECTRIC": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273867",
+   "name": "MIDDLE LION CAMPGROUND",
+   "lat": 34.5494,
+   "lng": -119.1662,
+   "types": {
+    "STANDARD NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273842",
+   "name": "CAMPO ALTO CAMPGROUND",
+   "lat": 34.8314,
+   "lng": -119.2048,
+   "types": {
+    "STANDARD NONELECTRIC": 17,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "231962",
+   "name": "MCGILL CAMPGROUND AND GROUP CAMPGROUND",
+   "lat": 34.8155556,
+   "lng": -119.0983333,
+   "types": {
+    "STANDARD NONELECTRIC": 71,
+    "MANAGEMENT": 7,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273875",
+   "name": "MT. PINOS CAMPGROUND",
+   "lat": 34.8137,
+   "lng": -119.1022,
+   "types": {
+    "STANDARD NONELECTRIC": 19
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273876",
+   "name": "CHUCHUPATE CAMPGROUND",
+   "lat": 34.7858,
+   "lng": -119.0019,
+   "types": {
+    "STANDARD NONELECTRIC": 29
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10399470",
+   "name": "Sycamore Flat Campground",
+   "lat": 34.41376,
+   "lng": -117.82513,
+   "types": {
+    "STANDARD NONELECTRIC": 11,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10203797",
+   "name": "Appletree Campground",
+   "lat": 34.386599,
+   "lng": -117.713431,
+   "types": {
+    "TENT ONLY NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10203806",
+   "name": "Peavine Campground",
+   "lat": 34.389624,
+   "lng": -117.718706,
+   "types": {
+    "TENT ONLY NONELECTRIC": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273870",
+   "name": "LA PANZA CAMPGROUND",
+   "lat": 35.3533,
+   "lng": -120.26,
+   "types": {
+    "STANDARD NONELECTRIC": 7
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233117",
+   "name": "CERRO ALTO CAMPGROUND",
+   "lat": 35.4275,
+   "lng": -120.7383333,
+   "types": {
+    "STANDARD NONELECTRIC": 9,
+    "TENT ONLY NONELECTRIC": 9,
+    "WALK TO": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273872",
+   "name": "NAVAJO FLATS CAMPGROUND",
+   "lat": 35.3689,
+   "lng": -120.3125,
+   "types": {
+    "STANDARD NONELECTRIC": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10323767",
+   "name": "American Canyon Campground",
+   "lat": 35.27681554,
+   "lng": -120.3075311,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273846",
+   "name": "TURKEY FLAT OHV STAGING AREA",
+   "lat": 35.3486,
+   "lng": -120.3509,
+   "types": {
+    "STANDARD NONELECTRIC": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10332703",
+   "name": "Mid Hills Campground",
+   "lat": 35.123425,
+   "lng": -115.433098,
+   "types": {
+    "STANDARD NONELECTRIC": 25,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10332664",
+   "name": "Hole-in-the-Wall Campground",
+   "lat": 35.045476,
+   "lng": -115.391395,
+   "types": {
+    "STANDARD NONELECTRIC": 35,
+    "MANAGEMENT": 1,
+    "HIKE TO": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10332661",
+   "name": "Black Canyon Group and Equestrian Campground",
+   "lat": 35.04859,
+   "lng": -115.382984,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1,
+    "GROUP EQUESTRIAN": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233116",
+   "name": "KIRK CREEK CAMPGROUND",
+   "lat": 35.9916667,
+   "lng": -121.4941667,
+   "types": {
+    "STANDARD NONELECTRIC": 32
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233118",
+   "name": "PONDEROSA CAMPGROUND",
+   "lat": 36.005,
+   "lng": -121.3763889,
+   "types": {
+    "STANDARD NONELECTRIC": 23
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10046933",
+   "name": "Hobo Campground",
+   "lat": 35.5744592,
+   "lng": -118.5287783,
+   "types": {
+    "TENT ONLY NONELECTRIC": 20,
+    "WALK TO": 3,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "120990",
+   "name": "HALFWAY GROUP CAMPGROUND",
+   "lat": 35.80294,
+   "lng": -118.451937,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 3,
+    "GROUP STANDARD AREA NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232795",
+   "name": "BOULDER GULCH",
+   "lat": 35.671211,
+   "lng": -118.470561,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 62
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234011",
+   "name": "CAMP 9",
+   "lat": 35.6983333,
+   "lng": -118.4291667,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 6,
+    "GROUP STANDARD NONELECTRIC": 3,
+    "RV NONELECTRIC": 21,
+    "STANDARD NONELECTRIC": 47,
+    "MANAGEMENT": 1,
+    "GROUP STANDARD AREA NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "121040",
+   "name": "THUNDERBIRD GROUP CAMPGROUND",
+   "lat": 35.815216,
+   "lng": -118.456926,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273869",
+   "name": "ESCONDIDO CAMPGROUND",
+   "lat": 36.1413,
+   "lng": -121.4931,
+   "types": {
+    "TENT ONLY NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273819",
+   "name": "WHITE OAKS CAMPGROUND",
+   "lat": 36.3263889,
+   "lng": -121.5736111,
+   "types": {
+    "STANDARD NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273874",
+   "name": "Santa Lucia Memorial Park Campground",
+   "lat": 36.1171,
+   "lng": -121.4627,
+   "types": {
+    "STANDARD NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273878",
+   "name": "CHINA CAMP CAMPGROUND",
+   "lat": 36.2955389,
+   "lng": -121.5675083,
+   "types": {
+    "STANDARD NONELECTRIC": 10
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234015",
+   "name": "PINNACLES CAMPGROUND",
+   "lat": 36.4663889,
+   "lng": -121.1761111,
+   "types": {
+    "CABIN NONELECTRIC": 6,
+    "RV ELECTRIC": 30,
+    "STANDARD NONELECTRIC": 74,
+    "GROUP STANDARD NONELECTRIC": 13,
+    "TENT ONLY NONELECTRIC": 7,
+    "CABIN ELECTRIC": 4
+   },
+   "electric_sites": 34,
+   "amps_counts": {
+    "30": 34
+   },
+   "sites": [
+    {
+     "site_id": "92866",
+     "loop": "D",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 36.49208238,
+     "lng": -121.1483741
+    },
+    {
+     "site_id": "92336",
+     "loop": "D",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 36.49188679,
+     "lng": -121.1480807
+    },
+    {
+     "site_id": "92650",
+     "loop": "D",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 36.49279073,
+     "lng": -121.1478824
+    }
+   ],
+   "chargers": [
+    {
+     "name": "PWRO - PINN East Pinnacles Camp Store",
+     "lat": 36.4935,
+     "lng": -121.1466,
+     "miles": 2.48896,
+     "network": "Non-Networked",
+     "connectors": [
+      "NEMA1450"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Pinnacles National Park - Pinnacles Visitor Center",
+     "lat": 36.49369941140128,
+     "lng": -121.146502385906,
+     "miles": 2.50288,
+     "network": "Non-Networked",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Tractor Supply Store - Front Entrance",
+     "lat": 36.414204,
+     "lng": -121.317706,
+     "miles": 8.67043,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772",
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 6,
+     "access": "public"
+    },
+    {
+     "name": "Soledad, CA - H Dela Rosa Street - Tesla Supercharger",
+     "lat": 36.418494,
+     "lng": -121.320323,
+     "miles": 8.68638,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 7,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "Kroger \u2013 Foods Co 387 (Soledad, CA)",
+     "lat": 36.41501,
+     "lng": -121.32015,
+     "miles": 8.77187,
+     "network": "Electrify America",
+     "connectors": [
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 4,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "Soledad Mission Shopping Center",
+     "lat": 36.415956,
+     "lng": -121.320801,
+     "miles": 8.77897,
+     "network": "EVRANGE",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 4,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "US Bank Soledad",
+     "lat": 36.4259663,
+     "lng": -121.3271327,
+     "miles": 8.86276,
+     "network": "EVCS",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "SUSD EV CHARGE STATION #2",
+     "lat": 36.427295,
+     "lng": -121.327675,
+     "miles": 8.86308,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "SUSD EV CHARGE STATION #1",
+     "lat": 36.427285,
+     "lng": -121.327675,
+     "miles": 8.86329,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772",
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Soledad, CA - Front Street - Tesla Supercharger",
+     "lat": 36.42997,
+     "lng": -121.334627,
+     "miles": 9.18047,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 8,
+     "level2_ports": 0,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "233655",
+   "name": "TULE",
+   "lat": 36.0802778,
+   "lng": -118.9022222,
+   "types": {
+    "STANDARD NONELECTRIC": 78,
+    "STANDARD ELECTRIC": 23,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 23,
+   "amps_counts": {
+    "50": 23
+   },
+   "sites": [
+    {
+     "site_id": "23261",
+     "loop": "NTUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.080858,
+     "lng": -118.899083
+    },
+    {
+     "site_id": "23301",
+     "loop": "NTUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.08156,
+     "lng": -118.899861
+    },
+    {
+     "site_id": "23240",
+     "loop": "NTUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.081308,
+     "lng": -118.899416
+    },
+    {
+     "site_id": "23323",
+     "loop": "STUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.078085,
+     "lng": -118.902162
+    },
+    {
+     "site_id": "23296",
+     "loop": "STUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.078377,
+     "lng": -118.90213
+    },
+    {
+     "site_id": "23280",
+     "loop": "STUL",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 36.078315,
+     "lng": -118.902329
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Eagle Feather #1",
+     "lat": 36.091591,
+     "lng": -118.882722,
+     "miles": 1.34142,
+     "network": "CHAEVI",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Eagle Feather #1",
+     "lat": 36.092004,
+     "lng": -118.882171,
+     "miles": 1.38307,
+     "network": "CHAEVI",
+     "connectors": [
+      "J1772",
+      "J1772COMBO",
+      "TESLA"
+     ],
+     "dc_fast_ports": 6,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "City of Porterville - Centennial",
+     "lat": 36.071559,
+     "lng": -119.015112,
+     "miles": 6.34713,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 6,
+     "access": "public"
+    },
+    {
+     "name": "Beneficial State Bank - Porterville",
+     "lat": 36.070305,
+     "lng": -119.015548,
+     "miles": 6.38021,
+     "network": "EVCS",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 6,
+     "access": "public"
+    },
+    {
+     "name": "City of Porterville",
+     "lat": 36.067663,
+     "lng": -119.017338,
+     "miles": 6.50179,
+     "network": "Non-Networked",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 2,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "City of Porterville - Transit Center",
+     "lat": 36.067902,
+     "lng": -119.017865,
+     "miles": 6.52884,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 4,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "Porterville Animal Services Center",
+     "lat": 36.069089,
+     "lng": -119.018657,
+     "miles": 6.56262,
+     "network": "FLO",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Finca Serena",
+     "lat": 36.058915,
+     "lng": -119.020374,
+     "miles": 6.77568,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 12,
+     "access": "public"
+    },
+    {
+     "name": "Porterville HS",
+     "lat": 36.065675,
+     "lng": -119.027004,
+     "miles": 7.05666,
+     "network": "EV Connect",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 6,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "246864",
+   "name": "Cold Springs Campground (CA)",
+   "lat": 36.452103,
+   "lng": -118.612164,
+   "types": {
+    "WALK TO": 9,
+    "TENT ONLY NONELECTRIC": 29,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10044710",
+   "name": "Atwell Mill Campground",
+   "lat": 36.464744,
+   "lng": -118.667181,
+   "types": {
+    "TENT ONLY NONELECTRIC": 19,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "123440",
+   "name": "LIMESTONE CAMPGROUND",
+   "lat": 35.962831,
+   "lng": -118.477293,
+   "types": {
+    "TENT ONLY NONELECTRIC": 19
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10303151",
+   "name": "Death Valley Backcountry Roadside Camping",
+   "lat": 36.461744,
+   "lng": -116.866609,
+   "types": {
+    "STANDARD NONELECTRIC": 46,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10124502",
+   "name": "Azalea Campground",
+   "lat": 36.743529,
+   "lng": -118.965325,
+   "types": {
+    "STANDARD NONELECTRIC": 61,
+    "MANAGEMENT": 9,
+    "RV NONELECTRIC": 16,
+    "TENT ONLY NONELECTRIC": 25
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10182463",
+   "name": "Kirch Flat Group Campground",
+   "lat": 36.87921576,
+   "lng": -119.1490899,
+   "types": {
+    "GROUP STANDARD AREA NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10044761",
+   "name": "Moraine Campground (CA)",
+   "lat": 36.784487,
+   "lng": -118.661091,
+   "types": {
+    "STANDARD NONELECTRIC": 117,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232780",
+   "name": "Aspen Hollow Group (Sequoia National Forest, CA)",
+   "lat": 36.781225,
+   "lng": -118.903799,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232781",
+   "name": "HUME LAKE",
+   "lat": 36.795433,
+   "lng": -118.907395,
+   "types": {
+    "STANDARD NONELECTRIC": 52,
+    "TENT ONLY NONELECTRIC": 16,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10044765",
+   "name": "Sheep Creek Campground",
+   "lat": 36.784503,
+   "lng": -118.661089,
+   "types": {
+    "STANDARD NONELECTRIC": 107,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "256932",
+   "name": "Big Meadow Campground - US Forest Service Sequoia National Forest (CA)",
+   "lat": 36.718474,
+   "lng": -118.829874,
+   "types": {
+    "TENT ONLY NONELECTRIC": 23,
+    "RV NONELECTRIC": 20
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10124445",
+   "name": "Crystal Springs Campground (CA)",
+   "lat": 36.744675,
+   "lng": -118.961786,
+   "types": {
+    "STANDARD NONELECTRIC": 31,
+    "TENT ONLY NONELECTRIC": 3,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10197849",
+   "name": "LANDSLIDE",
+   "lat": 36.76375232,
+   "lng": -118.8822086,
+   "types": {
+    "TENT ONLY NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "251363",
+   "name": "TEN MILE CAMPGROUND (CA)",
+   "lat": 36.753452,
+   "lng": -118.894138,
+   "types": {
+    "TENT ONLY NONELECTRIC": 6,
+    "RV NONELECTRIC": 4,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10004620",
+   "name": "Tuttle Creek Campground",
+   "lat": 36.565,
+   "lng": -118.127,
+   "types": {
+    "STANDARD NONELECTRIC": 82,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "272109",
+   "name": "Goodale Creek Campground",
+   "lat": 36.986,
+   "lng": -118.278,
+   "types": {
+    "STANDARD NONELECTRIC": 43
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273833",
+   "name": "McCabe Flat Campground",
+   "lat": 37.59659,
+   "lng": -120.00349,
+   "types": {
+    "TENT ONLY NONELECTRIC": 8,
+    "STANDARD NONELECTRIC": 1,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273838",
+   "name": "Willow Placer Campground",
+   "lat": 37.61037,
+   "lng": -120.00949,
+   "types": {
+    "STANDARD NONELECTRIC": 2,
+    "TENT ONLY NONELECTRIC": 6,
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10327316",
+   "name": "Wildcat Recreation Area Campground",
+   "lat": 37.207221,
+   "lng": -119.96645,
+   "types": {
+    "STANDARD NONELECTRIC": 16,
+    "EQUESTRIAN NONELECTRIC": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10327336",
+   "name": "Wildcat Equestrian Area",
+   "lat": 37.208191,
+   "lng": -119.962846,
+   "types": {
+    "GROUP EQUESTRIAN": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233509",
+   "name": "HIDDEN VIEW",
+   "lat": 37.1247222,
+   "lng": -119.8972222,
+   "types": {
+    "STANDARD ELECTRIC": 19,
+    "MANAGEMENT": 4,
+    "TENT ONLY NONELECTRIC": 13,
+    "GROUP STANDARD AREA ELECTRIC": 1,
+    "STANDARD NONELECTRIC": 19,
+    "GROUP STANDARD ELECTRIC": 1
+   },
+   "electric_sites": 21,
+   "amps_counts": {
+    "50": 18,
+    "20": 2,
+    "30": 1
+   },
+   "sites": [
+    {
+     "site_id": "42881",
+     "loop": "C",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "20/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 37.123911,
+     "lng": -119.891677
+    },
+    {
+     "site_id": "43868",
+     "loop": "C",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 37.123764,
+     "lng": -119.891026
+    },
+    {
+     "site_id": "42863",
+     "loop": "GROUP SITES",
+     "amps": 20,
+     "amps_status": "known",
+     "amps_raw": "20",
+     "plug": "5-20",
+     "plug_status": "inferred",
+     "water": false,
+     "lat": 37.122867,
+     "lng": -119.895916
+    },
+    {
+     "site_id": "43590",
+     "loop": "C",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": null,
+     "lat": 37.122402,
+     "lng": -119.892011
+    },
+    {
+     "site_id": "42875",
+     "loop": "B",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 37.121428,
+     "lng": -119.892604
+    },
+    {
+     "site_id": "43936",
+     "loop": "GROUP SITES",
+     "amps": 20,
+     "amps_status": "known",
+     "amps_raw": "20",
+     "plug": "5-20",
+     "plug_status": "inferred",
+     "water": false,
+     "lat": 37.122385,
+     "lng": -119.895172
+    },
+    {
+     "site_id": "42465",
+     "loop": "A",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "20/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": false,
+     "lat": 37.122781,
+     "lng": -119.894942
+    },
+    {
+     "site_id": "43593",
+     "loop": "B",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 37.122292,
+     "lng": -119.893875
+    },
+    {
+     "site_id": "43929",
+     "loop": "B",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 37.121877,
+     "lng": -119.894038
+    },
+    {
+     "site_id": "42512",
+     "loop": "A",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "20/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": false,
+     "lat": 37.123452,
+     "lng": -119.89395
+    },
+    {
+     "site_id": "43691",
+     "loop": "A",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "20/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": false,
+     "lat": 37.123435,
+     "lng": -119.894348
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Chawanakee Unified School District",
+     "lat": 37.129021,
+     "lng": -119.733529,
+     "miles": 9.04355,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 2,
+     "level2_ports": 0,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10007462",
+   "name": "Crowley Lake Campground",
+   "lat": 37.569,
+   "lng": -118.768,
+   "types": {
+    "STANDARD NONELECTRIC": 47
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10132033",
+   "name": "Bishop Park Campground (CA)",
+   "lat": 37.244598,
+   "lng": -118.594407,
+   "types": {
+    "TENT ONLY NONELECTRIC": 13,
+    "STANDARD NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10007458",
+   "name": "Horton Creek Campground",
+   "lat": 37.38,
+   "lng": -118.578,
+   "types": {
+    "STANDARD NONELECTRIC": 49
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "14902",
+   "name": "Pleasant Valley Pit Campground",
+   "lat": 37.401,
+   "lng": -118.511,
+   "types": {
+    "STANDARD NONELECTRIC": 78
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10132055",
+   "name": "Forks Campground (Inyo)",
+   "lat": 37.2546,
+   "lng": -118.5791,
+   "types": {
+    "STANDARD NONELECTRIC": 15,
+    "TENT ONLY NONELECTRIC": 11,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "258815",
+   "name": "Hawk Campground",
+   "lat": 37.853889,
+   "lng": -122.520278,
+   "types": {
+    "HIKE TO": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "272229",
+   "name": "BICENTENNIAL CAMPGROUND",
+   "lat": 37.8308917,
+   "lng": -122.5246639,
+   "types": {
+    "TENT ONLY NONELECTRIC": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10067346",
+   "name": "Haypress Campground",
+   "lat": 37.8608,
+   "lng": -122.5458,
+   "types": {
+    "HIKE TO": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10172170",
+   "name": "Rob Hill Group Campground",
+   "lat": 37.797537,
+   "lng": -122.475623,
+   "types": {
+    "GROUP TENT ONLY AREA NONELECTRIC": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233359",
+   "name": "Point Reyes National Seashore Campground",
+   "lat": 38.04121,
+   "lng": -122.800354,
+   "types": {
+    "BOAT IN": 24,
+    "HIKE TO": 40,
+    "GROUP TENT ONLY AREA NONELECTRIC": 3,
+    "GROUP HIKE TO": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232491",
+   "name": "KIRBY COVE CAMPGROUND",
+   "lat": 37.84035,
+   "lng": -122.4888889,
+   "types": {
+    "TENT ONLY NONELECTRIC": 5,
+    "PICNIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234072",
+   "name": "TUTTLETOWN RECREATION AREA",
+   "lat": 37.9838889,
+   "lng": -120.5080556,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1,
+    "STANDARD NONELECTRIC": 109,
+    "WALK TO": 43,
+    "TENT ONLY NONELECTRIC": 9,
+    "GROUP TENT ONLY AREA NONELECTRIC": 1,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234073",
+   "name": "GLORY HOLE RECREATION AREA",
+   "lat": 38.0075,
+   "lng": -120.5402778,
+   "types": {
+    "RV NONELECTRIC": 55,
+    "WALK TO": 20,
+    "STANDARD NONELECTRIC": 68,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10083840",
+   "name": "Yosemite Creek Campground",
+   "lat": 37.8263,
+   "lng": -119.5983,
+   "types": {
+    "STANDARD NONELECTRIC": 57,
+    "TENT ONLY NONELECTRIC": 17,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10083567",
+   "name": "White Wolf Campground",
+   "lat": 37.8703,
+   "lng": -119.6483,
+   "types": {
+    "MANAGEMENT": 25,
+    "STANDARD NONELECTRIC": 44,
+    "TENT ONLY NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "273836",
+   "name": "Railroad Flat Campground",
+   "lat": 37.61823,
+   "lng": -120.01967,
+   "types": {
+    "TENT ONLY NONELECTRIC": 3,
+    "STANDARD NONELECTRIC": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10174943",
+   "name": "Sweetwater (Stanislaus National Forest)",
+   "lat": 37.82397,
+   "lng": -120.00495,
+   "types": {
+    "STANDARD NONELECTRIC": 13
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10354715",
+   "name": "Meadowview Campground",
+   "lat": 38.18645967,
+   "lng": -120.0038346,
+   "types": {
+    "TENT ONLY NONELECTRIC": 11,
+    "STANDARD NONELECTRIC": 86,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10180062",
+   "name": "Pines Stanislaus",
+   "lat": 37.818951,
+   "lng": -120.093929,
+   "types": {
+    "STANDARD NONELECTRIC": 11,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "118995",
+   "name": "PINECREST DAY USE AREA",
+   "lat": 38.1913889,
+   "lng": -119.9933333,
+   "types": {
+    "GROUP PICNIC AREA": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10083845",
+   "name": "Tamarack Flat Campground",
+   "lat": 37.7517,
+   "lng": -119.7362,
+   "types": {
+    "STANDARD NONELECTRIC": 50,
+    "TENT ONLY NONELECTRIC": 3,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10083831",
+   "name": "Porcupine Flat Campground",
+   "lat": 37.8082,
+   "lng": -119.5657,
+   "types": {
+    "STANDARD NONELECTRIC": 49,
+    "TENT ONLY NONELECTRIC": 7
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10291355",
+   "name": "Buckeye",
+   "lat": 38.2389,
+   "lng": -119.3254,
+   "types": {
+    "STANDARD NONELECTRIC": 68
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10039845",
+   "name": "GULL LAKE CAMPGROUND",
+   "lat": 37.772485,
+   "lng": -119.08354,
+   "types": {
+    "STANDARD NONELECTRIC": 11
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10004152",
+   "name": "Camp 4",
+   "lat": 37.741426343,
+   "lng": -119.603357128,
+   "types": {
+    "TENT ONLY NONELECTRIC": 62,
+    "MANAGEMENT": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232447",
+   "name": "Upper Pines Campground",
+   "lat": 37.7361111,
+   "lng": -119.5625,
+   "types": {
+    "RV NONELECTRIC": 29,
+    "STANDARD NONELECTRIC": 204,
+    "TENT ONLY NONELECTRIC": 4,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10357087",
+   "name": "Union West - Union Reservoir (Stanislaus NF)",
+   "lat": 38.426576,
+   "lng": -119.998497,
+   "types": {
+    "STANDARD NONELECTRIC": 17
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10357105",
+   "name": "Waka Lu Hep Yo",
+   "lat": 38.322117,
+   "lng": -120.218441,
+   "types": {
+    "RV NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10357111",
+   "name": "Sandy Flat - Utica Reservoir (Stanislaus NF)",
+   "lat": 38.425666,
+   "lng": -120.013124,
+   "types": {
+    "STANDARD NONELECTRIC": 10,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10049270",
+   "name": "(Lake Alpine) Backpackers",
+   "lat": 38.478305,
+   "lng": -120.00303,
+   "types": {
+    "TENT ONLY NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "274314",
+   "name": "(LAKE ALPINE) SILVER VALLEY CAMPGROUND",
+   "lat": 38.4802,
+   "lng": -119.985,
+   "types": {
+    "STANDARD NONELECTRIC": 5,
+    "RV NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "274410",
+   "name": "(LAKE ALPINE)  SILVER TIP CAMPGROUND",
+   "lat": 38.4811,
+   "lng": -120.017,
+   "types": {
+    "STANDARD NONELECTRIC": 6,
+    "MANAGEMENT": 1,
+    "RV NONELECTRIC": 15
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "245489",
+   "name": "(Lake Alpine) Pine Marten",
+   "lat": 38.480752,
+   "lng": -119.988643,
+   "types": {
+    "STANDARD NONELECTRIC": 31,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10292145",
+   "name": "Chris Flat",
+   "lat": 38.3943,
+   "lng": -119.4562,
+   "types": {
+    "STANDARD NONELECTRIC": 15
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10290699",
+   "name": "Bootleg",
+   "lat": 38.4177,
+   "lng": -119.4535,
+   "types": {
+    "STANDARD NONELECTRIC": 63
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10291460",
+   "name": "Leavitt Meadows",
+   "lat": 38.3378,
+   "lng": -119.5542,
+   "types": {
+    "STANDARD NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10291424",
+   "name": "Obsidian",
+   "lat": 38.2999,
+   "lng": -119.4492,
+   "types": {
+    "STANDARD NONELECTRIC": 11
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10290681",
+   "name": "Crystal Springs",
+   "lat": 38.7642,
+   "lng": -119.8453,
+   "types": {
+    "RV NONELECTRIC": 17
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10291436",
+   "name": "Sonora Bridge",
+   "lat": 38.3674,
+   "lng": -119.4818,
+   "types": {
+    "STANDARD NONELECTRIC": 23
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "272246",
+   "name": "INDIAN CREEK CAMPGROUND (CA)",
+   "lat": 38.7479389,
+   "lng": -119.7848667,
+   "types": {
+    "STANDARD NONELECTRIC": 18,
+    "WALK TO": 9,
+    "GROUP WALK TO": 1,
+    "PICNIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10291477",
+   "name": "Markleeville",
+   "lat": 38.6977,
+   "lng": -119.7764,
+   "types": {
+    "STANDARD NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233708",
+   "name": "CHEKAKA RECREATION AREA LAKE MENDOCINO",
+   "lat": 39.2030556,
+   "lng": -123.1863889,
+   "types": {
+    "MANAGEMENT": 23,
+    "GROUP PICNIC AREA": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233532",
+   "name": "KYEN CAMPGROUND AND OAK GROVE DAY USE AREA",
+   "lat": 39.2366667,
+   "lng": -123.1777778,
+   "types": {
+    "RV ELECTRIC": 28,
+    "STANDARD NONELECTRIC": 65,
+    "MANAGEMENT": 8,
+    "GROUP PICNIC AREA": 1
+   },
+   "electric_sites": 28,
+   "amps_counts": {
+    "50": 28
+   },
+   "sites": [
+    {
+     "site_id": "40705",
+     "loop": "KYEN",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.237506,
+     "lng": -123.178305
+    },
+    {
+     "site_id": "40214",
+     "loop": "KYEN",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.23626,
+     "lng": -123.179462
+    },
+    {
+     "site_id": "40182",
+     "loop": "KYEN",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.236933,
+     "lng": -123.177855
+    }
+   ],
+   "chargers": [
+    {
+     "name": "HOTEL LOT1 COYOTE VALLEY 1",
+     "lat": 39.254995,
+     "lng": -123.211673,
+     "miles": 2.21457,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Thurston Chrysler Dodge Jeep Ram",
+     "lat": 39.190241,
+     "lng": -123.209388,
+     "miles": 3.62417,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 2,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Thurston Honda - XQ",
+     "lat": 39.189506,
+     "lng": -123.209611,
+     "miles": 3.6746,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "MENDO COLLEGE EAST EV4",
+     "lat": 39.188732,
+     "lng": -123.227097,
+     "miles": 4.23554,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "MENDO COLLEGE EAST EV3",
+     "lat": 39.188691,
+     "lng": -123.227105,
+     "miles": 4.23802,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "MENDO COLLEGE EAST EV2",
+     "lat": 39.188651,
+     "lng": -123.227109,
+     "miles": 4.24031,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "MENDO COLLEGE WEST EV1",
+     "lat": 39.188356,
+     "lng": -123.226674,
+     "miles": 4.24175,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "MENDO COLLEGE EAST EV1",
+     "lat": 39.188614,
+     "lng": -123.227109,
+     "miles": 4.2423,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10221652",
+   "name": "Letts Lake Campground",
+   "lat": 39.302844,
+   "lng": -122.707693,
+   "types": {
+    "STANDARD NONELECTRIC": 42,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221642",
+   "name": "Dixie Glade Campground",
+   "lat": 39.336276,
+   "lng": -122.703479,
+   "types": {
+    "STANDARD NONELECTRIC": 7,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221667",
+   "name": "Mill Valley Campground",
+   "lat": 39.31834,
+   "lng": -122.706169,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221657",
+   "name": "Little Stony",
+   "lat": 39.286417,
+   "lng": -122.576463,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10294618",
+   "name": "Englebright Lake Boat-In Campground ",
+   "lat": 39.23938,
+   "lng": -121.262479,
+   "types": {
+    "BOAT IN": 51
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234591",
+   "name": "SKILLMAN",
+   "lat": 39.31843,
+   "lng": -120.791918,
+   "types": {
+    "STANDARD NONELECTRIC": 12,
+    "EQUESTRIAN NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10049525",
+   "name": "Northshore Campground - Loon Lake (CA)",
+   "lat": 38.999568,
+   "lng": -120.318717,
+   "types": {
+    "MANAGEMENT": 1,
+    "STANDARD NONELECTRIC": 16,
+    "RV NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10199726",
+   "name": "West Point Campground",
+   "lat": 38.870948,
+   "lng": -120.441785,
+   "types": {
+    "STANDARD NONELECTRIC": 17,
+    "WALK TO": 4,
+    "MANAGEMENT": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10039838",
+   "name": "Ahart Campground",
+   "lat": 39.145997,
+   "lng": -120.408204,
+   "types": {
+    "STANDARD NONELECTRIC": 11,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10077451",
+   "name": "Dru Barner Campground",
+   "lat": 38.942886,
+   "lng": -120.764012,
+   "types": {
+    "EQUESTRIAN NONELECTRIC": 26,
+    "RV NONELECTRIC": 22,
+    "GROUP PICNIC AREA": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232261",
+   "name": "HAMPSHIRE ROCKS",
+   "lat": 39.310768,
+   "lng": -120.500006,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 29,
+    "TENT ONLY NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234592",
+   "name": "INDIAN SPRINGS",
+   "lat": 39.3293389,
+   "lng": -120.5694306,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 27,
+    "WALK TO": 7
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234589",
+   "name": "BIG BEND GROUP (YUBA RIVER)",
+   "lat": 39.3063889,
+   "lng": -120.5194444,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10220612",
+   "name": "Meeks Bay Resort",
+   "lat": 39.038191,
+   "lng": -120.123387,
+   "types": {
+    "STANDARD NONELECTRIC": 14,
+    "CABIN ELECTRIC": 21,
+    "RV ELECTRIC": 23,
+    "TENT ONLY NONELECTRIC": 36,
+    "MANAGEMENT": 5
+   },
+   "electric_sites": 44,
+   "amps_counts": {
+    "unknown": 21,
+    "50": 22,
+    "30": 1
+   },
+   "sites": [
+    {
+     "site_id": "10220622",
+     "loop": "Cabin Row",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 39.039974,
+     "lng": -120.122121
+    },
+    {
+     "site_id": "10220625",
+     "loop": "Cabin Row",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 39.039795,
+     "lng": -120.122289
+    },
+    {
+     "site_id": "10220620",
+     "loop": "Cabin Row",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 39.040031,
+     "lng": -120.121964
+    },
+    {
+     "site_id": "10220657",
+     "loop": "",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.037438,
+     "lng": -120.124445
+    },
+    {
+     "site_id": "10220645",
+     "loop": "",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.037442,
+     "lng": -120.125013
+    },
+    {
+     "site_id": "10220643",
+     "loop": "",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "15/30/50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 39.037581,
+     "lng": -120.124742
+    },
+    {
+     "site_id": "10220614",
+     "loop": "CABIN ROW",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": false,
+     "lat": 39.035758,
+     "lng": -120.119568
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Granlibakken Tahoe - Ski Hill Station",
+     "lat": 39.15537902334001,
+     "lng": -120.154246893379,
+     "miles": 8.25242,
+     "network": "Non-Networked",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Granlibakken Tahoe - Treetop Station",
+     "lat": 39.15729508916871,
+     "lng": -120.155224558628,
+     "miles": 8.39249,
+     "network": "Non-Networked",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Tahoe Tavern",
+     "lat": 39.160494,
+     "lng": -120.14321,
+     "miles": 8.50385,
+     "network": "INTERTIE",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 4,
+     "access": "public"
+    },
+    {
+     "name": "Tahoe City Public Utility District",
+     "lat": 39.166653,
+     "lng": -120.14823,
+     "miles": 8.96174,
+     "network": "Non-Networked",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Tahoe Luxury Properties - Tesla Destination",
+     "lat": 39.167011,
+     "lng": -120.145385,
+     "miles": 8.96471,
+     "network": "Tesla Destination",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Tahoe City, CA - Tesla Destination",
+     "lat": 39.167745,
+     "lng": -120.144472,
+     "miles": 9.0086,
+     "network": "Tesla Destination",
+     "connectors": [
+      "J1772",
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "Tahoe City, CA - Tesla Supercharger",
+     "lat": 39.167805,
+     "lng": -120.144478,
+     "miles": 9.01275,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 6,
+     "level2_ports": 0,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10305438",
+   "name": "Eagles Nest at Camp Richardson Resort",
+   "lat": 38.934443,
+   "lng": -120.040814,
+   "types": {
+    "STANDARD NONELECTRIC": 31
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "247867",
+   "name": "Alpine Meadow Campground",
+   "lat": 39.3204756,
+   "lng": -120.1221424,
+   "types": {
+    "STANDARD NONELECTRIC": 24
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221647",
+   "name": "Fouts",
+   "lat": 39.359736,
+   "lng": -122.652187,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221672",
+   "name": "North Fork - Mendocino National Forest",
+   "lat": 39.3791,
+   "lng": -122.648233,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233183",
+   "name": "PINES GROUP SITE - STONY GORGE RESERVOIR",
+   "lat": 39.5941667,
+   "lng": -122.5294444,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221637",
+   "name": "Davis Flat",
+   "lat": 39.362936,
+   "lng": -122.653723,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221662",
+   "name": "Mill Creek - Mendocino National Forest",
+   "lat": 39.35578,
+   "lng": -122.654079,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10221677",
+   "name": "South Fork Campground - Mendocino National Forest",
+   "lat": 39.361507,
+   "lng": -122.65259,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10309566",
+   "name": "Gold Lake 4 X 4 Campground",
+   "lat": 39.66898,
+   "lng": -120.66239,
+   "types": {
+    "STANDARD NONELECTRIC": 13,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192042",
+   "name": "Deanes Valley Family Cg (CA) Plumas Nf",
+   "lat": 39.889637,
+   "lng": -121.025063,
+   "types": {
+    "STANDARD NONELECTRIC": 7,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234547",
+   "name": "CARLTON",
+   "lat": 39.5191667,
+   "lng": -120.9997222,
+   "types": {
+    "STANDARD NONELECTRIC": 17
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234545",
+   "name": "SIERRA",
+   "lat": 39.631663,
+   "lng": -120.557752,
+   "types": {
+    "TENT ONLY NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10040012",
+   "name": "Hornswoggle Group Campground",
+   "lat": 39.41514444,
+   "lng": -121.1208333,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 5,
+    "GROUP RV AREA NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234544",
+   "name": "WILD PLUM",
+   "lat": 39.566812,
+   "lng": -120.602764,
+   "types": {
+    "TENT ONLY NONELECTRIC": 23,
+    "STANDARD NONELECTRIC": 24
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234535",
+   "name": "PACKSADDLE",
+   "lat": 39.624715,
+   "lng": -120.649859,
+   "types": {
+    "MANAGEMENT": 2,
+    "STANDARD NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234543",
+   "name": "RAMSHORN",
+   "lat": 39.539312,
+   "lng": -120.911519,
+   "types": {
+    "TENT ONLY NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114327",
+   "name": "Gold Lake Campground (CA)",
+   "lat": 39.6774,
+   "lng": -120.6461,
+   "types": {
+    "STANDARD NONELECTRIC": 37,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192142",
+   "name": "Ross Campground",
+   "lat": 39.734625,
+   "lng": -120.749923,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232766",
+   "name": "PASS CREEK CAMPGROUND",
+   "lat": 39.5040667,
+   "lng": -120.5343778,
+   "types": {
+    "STANDARD NONELECTRIC": 30
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10040022",
+   "name": "Madrone Cove Boat-in Campground",
+   "lat": 39.46920556,
+   "lng": -121.1641667,
+   "types": {
+    "BOAT IN": 10
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232756",
+   "name": "FIR TOP CAMPGROUND",
+   "lat": 39.4855556,
+   "lng": -120.5502778,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232757",
+   "name": "FINDLEY CAMPGROUND",
+   "lat": 39.4847222,
+   "lng": -120.5530556,
+   "types": {
+    "STANDARD NONELECTRIC": 14
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10039887",
+   "name": "Dark Day Campground",
+   "lat": 39.429375,
+   "lng": -121.1079528,
+   "types": {
+    "TENT ONLY NONELECTRIC": 10
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232759",
+   "name": "WOODCAMP CAMPGROUND",
+   "lat": 39.4855556,
+   "lng": -120.5477778,
+   "types": {
+    "STANDARD NONELECTRIC": 20
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232767",
+   "name": "EAST MEADOW CAMPGROUND",
+   "lat": 39.5008333,
+   "lng": -120.5325,
+   "types": {
+    "STANDARD NONELECTRIC": 44
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10137699",
+   "name": "Cottage Creek Campground (CA)",
+   "lat": 39.397758,
+   "lng": -121.148294,
+   "types": {
+    "STANDARD NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10040047",
+   "name": "Schoolhouse Campground (CA) ",
+   "lat": 39.41807778,
+   "lng": -121.1208333,
+   "types": {
+    "STANDARD NONELECTRIC": 55,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234534",
+   "name": "UNION FLAT",
+   "lat": 39.568073,
+   "lng": -120.744984,
+   "types": {
+    "TENT ONLY NONELECTRIC": 3,
+    "STANDARD NONELECTRIC": 7,
+    "WALK TO": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234541",
+   "name": "LOGANVILLE",
+   "lat": 39.5647222,
+   "lng": -120.6611111,
+   "types": {
+    "TENT ONLY NONELECTRIC": 19
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234540",
+   "name": "SALMON CREEK",
+   "lat": 39.623461,
+   "lng": -120.612441,
+   "types": {
+    "STANDARD NONELECTRIC": 24,
+    "MANAGEMENT": 3,
+    "TENT ONLY NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234538",
+   "name": "CAL-IDA",
+   "lat": 39.52,
+   "lng": -120.9966667,
+   "types": {
+    "STANDARD NONELECTRIC": 7,
+    "MANAGEMENT": 6,
+    "RV NONELECTRIC": 1,
+    "TENT ONLY NONELECTRIC": 5
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234546",
+   "name": "CHAPMAN",
+   "lat": 39.6294444,
+   "lng": -120.5447222,
+   "types": {
+    "TENT ONLY NONELECTRIC": 4,
+    "STANDARD NONELECTRIC": 16,
+    "MANAGEMENT": 1,
+    "RV NONELECTRIC": 4,
+    "WALK TO": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234539",
+   "name": "SARDINE LAKE",
+   "lat": 39.619689,
+   "lng": -120.617159,
+   "types": {
+    "STANDARD NONELECTRIC": 26,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10039993",
+   "name": "Garden Point Boat-in Campground",
+   "lat": 39.43333056,
+   "lng": -121.1241667,
+   "types": {
+    "BOAT IN": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234542",
+   "name": "FIDDLE CREEK",
+   "lat": 39.5183333,
+   "lng": -120.9925,
+   "types": {
+    "TENT ONLY NONELECTRIC": 15
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232371",
+   "name": "YUBA PASS CAMPGROUND",
+   "lat": 39.61583,
+   "lng": -120.490479,
+   "types": {
+    "STANDARD NONELECTRIC": 20
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232828",
+   "name": "COTTONWOOD (CA)",
+   "lat": 39.8847222,
+   "lng": -120.2366667,
+   "types": {
+    "MANAGEMENT": 12,
+    "STANDARD NONELECTRIC": 12,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234537",
+   "name": "DIABLO",
+   "lat": 39.6330556,
+   "lng": -120.6377778,
+   "types": {
+    "STANDARD NONELECTRIC": 12,
+    "TENT ONLY NONELECTRIC": 7
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10176093",
+   "name": "Camp Discovery Group Camp (Red Bluff Recreation Area)",
+   "lat": 40.154813,
+   "lng": -122.197296,
+   "types": {
+    "GROUP STANDARD AREA ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "10176094",
+     "loop": "n/a",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": null,
+     "lng": null
+    }
+   ],
+   "chargers": [
+    {
+     "name": "HOSPITAL SECH EV 02",
+     "lat": 40.148296,
+     "lng": -122.220412,
+     "miles": 1.30383,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "HOSPITAL SECH EV 01",
+     "lat": 40.148333,
+     "lng": -122.220444,
+     "miles": 1.30455,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Red Bluff, CA - S Main St - Tesla Supercharger",
+     "lat": 40.163075,
+     "lng": -122.228937,
+     "miles": 1.76935,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 12,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA RED BLUFF DC3",
+     "lat": 40.181731,
+     "lng": -122.219694,
+     "miles": 2.20336,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA RED BLUFF DC1",
+     "lat": 40.181723,
+     "lng": -122.219718,
+     "miles": 2.20358,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA RED BLUFF DC2",
+     "lat": 40.181733,
+     "lng": -122.219704,
+     "miles": 2.20376,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA RED BLUFF L2",
+     "lat": 40.181773,
+     "lng": -122.219661,
+     "miles": 2.20487,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "Best Western Antelope Inn - Tesla Destination",
+     "lat": 40.181715,
+     "lng": -122.220555,
+     "miles": 2.2273,
+     "network": "Tesla Destination",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 3,
+     "access": "public"
+    },
+    {
+     "name": "Red Bluff, CA - Tesla Supercharger",
+     "lat": 40.182231,
+     "lng": -122.2275,
+     "miles": 2.4768,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 8,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "Growney Motors",
+     "lat": 40.182376,
+     "lng": -122.238168,
+     "miles": 2.88041,
+     "network": "EV Connect",
+     "connectors": [
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10110742",
+   "name": "Sundew Campground (CA)",
+   "lat": 39.9008,
+   "lng": -121.2021,
+   "types": {
+    "STANDARD NONELECTRIC": 21,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10047182",
+   "name": "Warner Valley Campground",
+   "lat": 40.4422569,
+   "lng": -121.395694,
+   "types": {
+    "STANDARD NONELECTRIC": 17
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114312",
+   "name": "Gansner Bar Campground (CA)",
+   "lat": 40.0199,
+   "lng": -121.2231,
+   "types": {
+    "STANDARD NONELECTRIC": 14
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192147",
+   "name": "Silver Lake Campground (Plumas National Forest, CA)",
+   "lat": 39.95908,
+   "lng": -121.135474,
+   "types": {
+    "STANDARD NONELECTRIC": 9,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114427",
+   "name": "Queen Lily Campground (Plumas)",
+   "lat": 40.0458,
+   "lng": -121.2181,
+   "types": {
+    "STANDARD NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232290",
+   "name": "GURNSEY CREEK",
+   "lat": 40.3088889,
+   "lng": -121.4266667,
+   "types": {
+    "MANAGEMENT": 52,
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192152",
+   "name": "Snake Lake Campground and Equestrian Camp",
+   "lat": 39.973924,
+   "lng": -121.015427,
+   "types": {
+    "STANDARD NONELECTRIC": 9,
+    "EQUESTRIAN NONELECTRIC": 8,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192102",
+   "name": "Meadow Camp Campground",
+   "lat": 39.93175,
+   "lng": -121.042427,
+   "types": {
+    "STANDARD NONELECTRIC": 6,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114392",
+   "name": "Mill Creek Campground (Plumas)",
+   "lat": 39.9138,
+   "lng": -121.1881,
+   "types": {
+    "STANDARD NONELECTRIC": 10,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114404",
+   "name": "North Fork Campground (Plumas)",
+   "lat": 40.0401,
+   "lng": -121.2201,
+   "types": {
+    "STANDARD NONELECTRIC": 17,
+    "STANDARD ELECTRIC": 4,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 4,
+   "amps_counts": {
+    "unknown": 4
+   },
+   "sites": [
+    {
+     "site_id": "10114405",
+     "loop": "North Fork",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.04142479,
+     "lng": -121.21892127
+    },
+    {
+     "site_id": "10114409",
+     "loop": "North Fork",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.04070265,
+     "lng": -121.21950559
+    },
+    {
+     "site_id": "10114406",
+     "loop": "North Fork",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.041181899,
+     "lng": -121.219017777
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10192132",
+   "name": "Rock Creek Campground (CA)",
+   "lat": 39.901097,
+   "lng": -121.135475,
+   "types": {
+    "STANDARD NONELECTRIC": 6,
+    "MANAGEMENT": 4
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232266",
+   "name": "HUTCHINS",
+   "lat": 39.8830556,
+   "lng": -121.1991667,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10114366",
+   "name": "Grizzly Creek Campground (CA)",
+   "lat": 39.8672,
+   "lng": -121.2071,
+   "types": {
+    "STANDARD NONELECTRIC": 11
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10008944",
+   "name": "Greenville Campground",
+   "lat": 40.157916,
+   "lng": -120.956755,
+   "types": {
+    "STANDARD NONELECTRIC": 19
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192027",
+   "name": "Conklin Park Family Campground (CA) Plumas NF",
+   "lat": 40.0467,
+   "lng": -120.3685,
+   "types": {
+    "STANDARD NONELECTRIC": 1,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192032",
+   "name": "Crocker Campground",
+   "lat": 39.891041,
+   "lng": -120.42199,
+   "types": {
+    "STANDARD NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192092",
+   "name": "Meadow View Family Campground",
+   "lat": 40.0351,
+   "lng": -120.2126,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10192077",
+   "name": "Laufman Family Campground",
+   "lat": 40.1356,
+   "lng": -120.3483,
+   "types": {
+    "STANDARD NONELECTRIC": 6,
+    "MANAGEMENT": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233296",
+   "name": "BLACK MOUNTAIN LOOKOUT",
+   "lat": 40.1152778,
+   "lng": -120.3211111,
+   "types": {
+    "CABIN ELECTRIC": 1
+   },
+   "electric_sites": 1,
+   "amps_counts": {
+    "unknown": 1
+   },
+   "sites": [
+    {
+     "site_id": "77242",
+     "loop": "BLACK MOUNTAIN LOOKOUT",
+     "amps": null,
+     "amps_status": "unknown",
+     "amps_raw": null,
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null,
+     "lat": 40.114645,
+     "lng": -120.321228
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "232824",
+   "name": "Big Cove (Plumas National Forest, CA)",
+   "lat": 39.9019444,
+   "lng": -120.1725,
+   "types": {
+    "STANDARD NONELECTRIC": 39,
+    "MANAGEMENT": 28
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232826",
+   "name": "CHILCOOT",
+   "lat": 39.8655556,
+   "lng": -120.1661111,
+   "types": {
+    "STANDARD NONELECTRIC": 34,
+    "MANAGEMENT": 5,
+    "TENT ONLY NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "239632",
+   "name": "East Fork Campground \u2013 Six Rivers NF (CA)",
+   "lat": 40.90465,
+   "lng": -123.706055,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10010172",
+   "name": "Skunk Point Group Campground",
+   "lat": 40.736442,
+   "lng": -123.23299,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "238333",
+   "name": "Pigeon Point Group Campground",
+   "lat": 40.76705358,
+   "lng": -123.1302704,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157533",
+   "name": "Bridge Camp (CA)",
+   "lat": 40.87287582,
+   "lng": -122.9153598,
+   "types": {
+    "STANDARD NONELECTRIC": 11
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "238331",
+   "name": "Hayden Flat Group Campground",
+   "lat": 40.78389513,
+   "lng": -123.3433206,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 3
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157273",
+   "name": "Jones Valley Inlet Dispersed Area (CA)",
+   "lat": 40.728781,
+   "lng": -122.230061,
+   "types": {
+    "PICNIC": 21,
+    "STANDARD NONELECTRIC": 21
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157230",
+   "name": "Gregory Beach Dispersed Area (CA)",
+   "lat": 40.88490158,
+   "lng": -122.3705088,
+   "types": {
+    "PICNIC": 21,
+    "STANDARD NONELECTRIC": 21
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10145702",
+   "name": "MCCLOUD BRIDGE",
+   "lat": 40.938335,
+   "lng": -122.244999,
+   "types": {
+    "STANDARD NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157490",
+   "name": "Beehive Dispersed Area (CA)",
+   "lat": 40.848797,
+   "lng": -122.403047,
+   "types": {
+    "MANAGEMENT": 2,
+    "PICNIC": 21,
+    "STANDARD NONELECTRIC": 21
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157359",
+   "name": "Lower Jones Valley (CA)",
+   "lat": 40.72756035,
+   "lng": -122.2280825,
+   "types": {
+    "MANAGEMENT": 13,
+    "STANDARD NONELECTRIC": 9
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157438",
+   "name": "Salt Creek Dispersed Area (CA)",
+   "lat": 40.843322,
+   "lng": -122.354303,
+   "types": {
+    "PICNIC": 21,
+    "STANDARD NONELECTRIC": 21
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "233257",
+   "name": "Manzanita Lake Camping Cabins (CA)",
+   "lat": 40.53,
+   "lng": -121.5619444,
+   "types": {
+    "CABIN NONELECTRIC": 22
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232902",
+   "name": "MERRILL CAMPGROUND",
+   "lat": 40.5481194,
+   "lng": -120.8120056,
+   "types": {
+    "STANDARD ELECTRIC": 115,
+    "MANAGEMENT": 134,
+    "STANDARD NONELECTRIC": 51,
+    "GROUP STANDARD ELECTRIC": 2
+   },
+   "electric_sites": 117,
+   "amps_counts": {
+    "50": 117
+   },
+   "sites": [
+    {
+     "site_id": "64087",
+     "loop": "MERRILL CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.549134583,
+     "lng": -120.810616983
+    },
+    {
+     "site_id": "64388",
+     "loop": "MERRILL CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.550273819,
+     "lng": -120.812951361
+    },
+    {
+     "site_id": "64166",
+     "loop": "MERRILL CAMPGROUND",
+     "amps": 50,
+     "amps_status": "known",
+     "amps_raw": "50",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.548999329,
+     "lng": -120.809867745
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "118440",
+   "name": "Aspen Grove Campground (CA)",
+   "lat": 40.5550194,
+   "lng": -120.7744139,
+   "types": {
+    "MANAGEMENT": 1,
+    "TENT ONLY NONELECTRIC": 27
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232916",
+   "name": "WEST EAGLE CAMPGROUND",
+   "lat": 40.5486111,
+   "lng": -120.7813889,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232247",
+   "name": "EAGLE CAMPGROUND",
+   "lat": 40.54785,
+   "lng": -120.7830556,
+   "types": {
+    "MANAGEMENT": 3,
+    "STANDARD NONELECTRIC": 44,
+    "GROUP STANDARD NONELECTRIC": 2,
+    "STANDARD ELECTRIC": 2
+   },
+   "electric_sites": 2,
+   "amps_counts": {
+    "30": 2
+   },
+   "sites": [
+    {
+     "site_id": "86778",
+     "loop": "SNGL",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.549401,
+     "lng": -120.779319
+    },
+    {
+     "site_id": "86412",
+     "loop": "SNGL",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 40.550017,
+     "lng": -120.778943
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "234691",
+   "name": "FISH LAKE CAMPGROUND",
+   "lat": 41.2641667,
+   "lng": -123.6844444,
+   "types": {
+    "STANDARD NONELECTRIC": 24
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157382",
+   "name": "Preacher Meadow (CA)",
+   "lat": 40.96313183,
+   "lng": -122.7304608,
+   "types": {
+    "STANDARD NONELECTRIC": 45
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "123390",
+   "name": "HIDDEN HORSE EQUESTRIAN CAMPGROUND",
+   "lat": 41.2196611,
+   "lng": -122.9103139,
+   "types": {
+    "EQUESTRIAN NONELECTRIC": 6
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157481",
+   "name": "Trinity River (CA)",
+   "lat": 41.10877789,
+   "lng": -122.7046158,
+   "types": {
+    "STANDARD NONELECTRIC": 8
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10157211",
+   "name": "Eagle Creek (CA)",
+   "lat": 41.15290955,
+   "lng": -122.6684578,
+   "types": {
+    "MANAGEMENT": 18
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "255119",
+   "name": "FOWLERS CAMPGROUND",
+   "lat": 41.2448556,
+   "lng": -122.0232556,
+   "types": {
+    "STANDARD NONELECTRIC": 36
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10005351",
+   "name": "Blue Lake Campground Group Site - Modoc NF (CA)",
+   "lat": 41.14277778,
+   "lng": -120.28,
+   "types": {
+    "GROUP RV AREA NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10229798",
+   "name": "Patterson Guard Station",
+   "lat": 41.19776,
+   "lng": -120.18868,
+   "types": {
+    "CABIN NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234692",
+   "name": "DILLON CREEK CAMPGROUND",
+   "lat": 41.5733333,
+   "lng": -123.5430556,
+   "types": {
+    "STANDARD NONELECTRIC": 27
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10236806",
+   "name": "Juanita Lake Campground",
+   "lat": 41.8174,
+   "lng": -122.1242,
+   "types": {
+    "STANDARD NONELECTRIC": 22,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "274288",
+   "name": "CROSSROADS CAMPGROUND",
+   "lat": 34.2108778,
+   "lng": -114.21505,
+   "types": {
+    "STANDARD NONELECTRIC": 26
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "232777",
+   "name": "LOGGER FLAT GROUP",
+   "lat": 36.776003,
+   "lng": -118.8946,
+   "types": {
+    "GROUP STANDARD NONELECTRIC": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10005253",
+   "name": "(Lake Alpine) West Shore",
+   "lat": 38.477333,
+   "lng": -120.008045,
+   "types": {
+    "STANDARD NONELECTRIC": 24,
+    "MANAGEMENT": 1
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10305353",
+   "name": "Badgers Den at Camp Richardson Resort",
+   "lat": 38.934443,
+   "lng": -120.040814,
+   "types": {
+    "STANDARD NONELECTRIC": 84
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10220609",
+   "name": "Wawona Horse Campsites",
+   "lat": 37.539277,
+   "lng": -119.653589,
+   "types": {
+    "EQUESTRIAN NONELECTRIC": 2
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "10305470",
+   "name": "RV Village Campground at Camp Richardson Resort",
+   "lat": 38.934443,
+   "lng": -120.040814,
+   "types": {
+    "RV ELECTRIC": 98
+   },
+   "electric_sites": 98,
+   "amps_counts": {
+    "30": 98
+   },
+   "sites": [
+    {
+     "site_id": "10305524",
+     "loop": "RV Village Campground",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 38.93251326,
+     "lng": -120.04261002
+    },
+    {
+     "site_id": "10305555",
+     "loop": "RV Village Campground",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 38.93277432,
+     "lng": -120.04216339
+    },
+    {
+     "site_id": "10305561",
+     "loop": "RV Village Campground",
+     "amps": 30,
+     "amps_status": "known",
+     "amps_raw": "30",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true,
+     "lat": 38.93305962,
+     "lng": -120.0414501
+    }
+   ],
+   "chargers": [
+    {
+     "name": "South Lake Tahoe, CA - Emerald Bay Road - Tesla Supercharger",
+     "lat": 38.914597,
+     "lng": -120.005378,
+     "miles": 2.34949,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 12,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA SOUTH LAKE DC2",
+     "lat": 38.913304,
+     "lng": -120.003666,
+     "miles": 2.47652,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA SOUTH LAKE DC1",
+     "lat": 38.912991,
+     "lng": -120.003628,
+     "miles": 2.49095,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+     ],
+     "dc_fast_ports": 1,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "GF4EVA SOUTH LAKE L2",
+     "lat": 38.913324,
+     "lng": -120.002931,
+     "miles": 2.50784,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "KEEP TAHOE BLUE CT4K",
+     "lat": 38.934145,
+     "lng": -119.978231,
+     "miles": 3.37184,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "South Lake Tahoe, CA - Modesto Avenue - Tesla Supercharger",
+     "lat": 38.94037,
+     "lng": -119.977871,
+     "miles": 3.41558,
+     "network": "Tesla",
+     "connectors": [
+      "TESLA"
+     ],
+     "dc_fast_ports": 12,
+     "level2_ports": 0,
+     "access": "public"
+    },
+    {
+     "name": "South Lake Tahoe Recreation & Aquatics Center",
+     "lat": 38.94378,
+     "lng": -119.97379,
+     "miles": 3.66779,
+     "network": "Blink Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 6,
+     "access": "public"
+    },
+    {
+     "name": "EL DORADO SLT LIBRARY",
+     "lat": 38.94403,
+     "lng": -119.973052,
+     "miles": 3.70997,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772",
+      "TESLA"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 1,
+     "access": "public"
+    },
+    {
+     "name": "EL DORADO SLT EDC GOV 1",
+     "lat": 38.932796,
+     "lng": -119.971559,
+     "miles": 3.73301,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    },
+    {
+     "name": "EL DORADO SLT EDC GOV 2",
+     "lat": 38.932815,
+     "lng": -119.971549,
+     "miles": 3.73351,
+     "network": "ChargePoint Network",
+     "connectors": [
+      "J1772"
+     ],
+     "dc_fast_ports": 0,
+     "level2_ports": 2,
+     "access": "public"
+    }
+   ],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  },
+  {
+   "id": "10157316",
+   "name": "Jones Valley Inlet West Dispersed Area (CA)",
+   "lat": 40.728772,
+   "lng": -122.230092,
+   "types": {
+    "STANDARD NONELECTRIC": 21,
+    "PICNIC": 21
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234548",
+   "name": "INDIAN VALLEY",
+   "lat": 39.513678,
+   "lng": -120.983507,
+   "types": {
+    "MANAGEMENT": 1,
+    "STANDARD NONELECTRIC": 16
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
+  },
+  {
+   "id": "234549",
+   "name": "ROCKY REST",
+   "lat": 39.513501,
+   "lng": -120.977713,
+   "types": {
+    "STANDARD NONELECTRIC": 10
+   },
+   "electric_sites": 0,
+   "amps_counts": {},
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "campsites"
+   ]
   }
+ ],
+ "grid_enumerated": true,
+ "queries_done": [
+  "campground",
+  "resort",
+  "rv"
  ]
 }

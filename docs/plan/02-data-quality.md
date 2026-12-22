@@ -1,6 +1,6 @@
 ---
 title: Plug Camper - First run and data quality
-status: run complete, enumeration gap found
+status: complete with three enumeration passes
 created: 2026-12-21
 tags: [plug-camper, research, data]
 ---
@@ -71,3 +71,27 @@ Success test from the design: amperage is known for 90 percent of electric sites
 The list comes from RIDB with `state=CA&activity=CAMPING`. Two campgrounds found earlier through the website, RV Village at Camp Richardson (98 electric sites) and Meeks Bay Resort, are in RIDB as reservable, enabled campgrounds but have **no address and no activities recorded**, so that query never returns them. They are resort-style, concessionaire-run campgrounds, exactly the kind most likely to have hookups, so the electric count above is probably too low.
 
 Likely fix: enumerate by location (latitude, longitude and radius across California, filtering to type `Campground` and reservable) instead of by state and activity. Needs a test-first change to `plugcamper/ridb.py`, a grid of search points, and a re-run for the newly found campgrounds only (the 391 are cached).
+
+## Enumeration fix and final numbers (2026-12-22)
+The state-and-activity query missed campgrounds that have no address or activities in RIDB. Two extra official-API passes were added and merged by campground id:
+1. **Location grid:** RIDB search by latitude, longitude and 25-mile radius over a 170-point California grid, keeping reservable, enabled facilities of type Campground inside a coarse California outline. List grew from 391 to 607. Found Meeks Bay Resort.
+2. **Text queries** ("campground", "resort", "rv"): +9 more. Found RV Village at Camp Richardson, which RIDB's location search does not return even from 6 miles away.
+
+Everything uses only the official RIDB API (about 750 requests on 2026-12-22 at 2 seconds apart, no blocks).
+
+| Measure | Result |
+|---|---|
+| Campgrounds in the list | 616 |
+| Campgrounds with electric sites | 35 (6 percent), 542 electric sites |
+| Electric sites by amps | 30 A: 222, 50 A: 268, unknown: 44, 20 A: 5, 15 A: 2, 100 A: 1 |
+| Electric sites with a known amp value | 498 of 542 (92 percent) |
+| Electric campgrounds where every electric site has amps | 20 of 35 (14 have none, mostly cabins) |
+| Electric campgrounds with a public charger within 10 miles | 19 of 35 (17 with DC fast), median nearest 2.4 miles |
+
+Largest: Merrill (117 at 50 A), RV Village at Camp Richardson (98 at 30 A), Meeks Bay Resort (44: 22 at 50 A, 1 at 30 A, 21 unknown), Pinnacles (34 at 30 A), Codorniz (33).
+
+### Caveats
+- Still not guaranteed exhaustive. RIDB's location search is known to omit some campgrounds, and text queries only match names. Border campgrounds within a few miles of the outline can be wrongly in or out.
+- Plug type is inferred from amps (only 20, 30 and 50 A map to a plug).
+- Whether EV charging is allowed at an electric site is not in the data. Always confirm with the campground.
+- Campgrounds run by state and county systems (not on Recreation.gov) are out of scope until phase 2.
