@@ -87,3 +87,23 @@ test('no horizontal scroll at 390px', async () => {
   const over = await page.evaluate(() => document.documentElement.scrollWidth > 390);
   assert.strictEqual(over, false);
 });
+
+test('accepts a bare array of campgrounds', async () => {
+  const page = await open({}, '/tests/fixtures/campgrounds_array.json');
+  assert.deepStrictEqual((await names(page)).sort(), ['Alpha RV', 'Beta Resort', 'Gamma Cabins', 'Zeta Mixed']);
+});
+
+test('rows with coordinates link to maps, rows without do not', async () => {
+  const page = await open();
+  const href = await page.getAttribute('.row[data-id="1"] a.maps', 'href');
+  assert.strictEqual(href, 'https://www.google.com/maps/search/?api=1&query=38.9%2C-120');
+  assert.strictEqual(await page.$('.row[data-id="3"] a.maps'), null);
+});
+
+test('default data path works when served from the page folder or one level up', async () => {
+  const page = await browser.newPage();
+  await page.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
+  await page.goto(`${base}/site/index.html`);
+  await page.waitForSelector('#status[data-ready="1"]');
+  assert.ok((await names(page)).length > 10);
+});

@@ -5,12 +5,12 @@ h1 { margin: 0 0 8px; font-size: 1.3rem; }
 .filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 0.95rem; }
 #status { font-size: 0.8rem; opacity: 0.85; }
 main { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 12px; }
-#map { height: 40vh; min-height: 220px; border-radius: 8px; }
+#map { background: #e3ebe1; height: 40vh; min-height: 220px; border-radius: 8px; }
 #list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .row { background: #fff; border: 1px solid #dde2da; border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; }
 .name { font-weight: 600; }
 .meta { font-size: 0.9rem; color: #43524a; overflow-wrap: anywhere; }
-.book { font-size: 0.9rem; }
+.book, .maps { font-size: 0.9rem; }
 #empty { padding: 16px; text-align: center; }
 footer { padding: 12px 16px 24px; font-size: 0.8rem; color: #43524a; overflow-wrap: anywhere; }
 @media (min-width: 900px) {
