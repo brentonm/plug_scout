@@ -7,9 +7,10 @@ from plugcamper.chargers import nearby_chargers
 from plugcamper.client import Blocked, Client
 from plugcamper.campsites import fetch_campsites
 from plugcamper.limiter import DailyCapReached, Limiter
-from plugcamper.ridb import california_grid, list_campgrounds, list_campgrounds_by_location
+from plugcamper.ridb import (DEFAULT_QUERIES, california_grid, list_campgrounds,
+                             list_campgrounds_by_location, list_campgrounds_by_query)
 
-STAGES = ("enumerate", "grid", "campsites", "chargers")
+STAGES = ("enumerate", "grid", "query", "campsites", "chargers")
 
 
 def _load(path):
@@ -36,7 +37,7 @@ def _charger_point(c):
     return None
 
 
-def run(data_dir, client, today, stages=STAGES, grid_points=None):
+def run(data_dir, client, today, stages=STAGES, grid_points=None, queries=None):
     os.makedirs(data_dir, exist_ok=True)
     path = os.path.join(data_dir, "campgrounds.json")
     data = _load(path)
@@ -57,6 +58,17 @@ def run(data_dir, client, today, stages=STAGES, grid_points=None):
                                                     sites=[], chargers=[], stages_done=[]))
             data["grid_enumerated"] = True
             _save(path, data)
+        if "query" in stages:
+            wanted = list(DEFAULT_QUERIES if queries is None else queries)
+            pending = [q for q in wanted if q not in data.setdefault("queries_done", [])]
+            if pending:
+                have = {c["id"] for c in data["campgrounds"]}
+                for c in list_campgrounds_by_query(client, pending):
+                    if c["id"] not in have:
+                        data["campgrounds"].append(dict(c, types=None, electric_sites=0, amps_counts={},
+                                                        sites=[], chargers=[], stages_done=[]))
+                data["queries_done"].extend(pending)
+                _save(path, data)
         if "campsites" in stages:
             for c in data["campgrounds"]:
                 if "campsites" in c["stages_done"]:

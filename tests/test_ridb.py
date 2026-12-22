@@ -127,3 +127,39 @@ def test_location_list_filters_dedupes_and_pages():
 def test_location_list_zero_coordinates_excluded():
     c = LocClient({(38.9, -120.0): [loc_fac(1, lat=0, lng=0)]})
     assert list_campgrounds_by_location(c, [(38.9, -120.0)]) == []
+
+
+# ---- text query enumeration ----
+from urllib.parse import unquote
+from plugcamper.ridb import list_campgrounds_by_query
+
+
+class QueryClient:
+    def __init__(self, by_query):
+        self.by_query, self.calls = by_query, []
+
+    def get_json(self, url, headers=None):
+        self.calls.append((url, headers))
+        q = dict(p.split("=", 1) for p in url.split("?")[1].split("&"))
+        items_all = self.by_query.get(unquote(q["query"]), [])
+        offset = int(q["offset"])
+        return {"METADATA": {"RESULTS": {"TOTAL_COUNT": len(items_all)}},
+                "RECDATA": items_all[offset:offset + 50]}
+
+
+def test_query_list_filters_dedupes_and_pages():
+    a = [loc_fac(1), loc_fac(2, typ="Facility"), loc_fac(3, lat=45.5, lng=-122.6)]
+    b = [loc_fac(1)] + [loc_fac(100 + i) for i in range(55)]
+    c = QueryClient({"campground": a, "RV village": b})
+    out = list_campgrounds_by_query(c, ["campground", "RV village"])
+    ids = [x["id"] for x in out]
+    assert ids.count("1") == 1 and "2" not in ids and "3" not in ids and len(ids) == 56
+    url, headers = c.calls[0]
+    assert url == "https://ridb.recreation.gov/api/v1/facilities?query=campground&limit=50&offset=0"
+    assert headers == {"apikey": "placeholder"}
+    assert any("query=RV%20village" in u for u, _ in c.calls)
+    assert sum("query=RV%20village" in u for u, _ in c.calls) == 2
+
+
+def test_query_list_empty_results():
+    assert list_campgrounds_by_query(QueryClient({}), ["nothing"]) == []

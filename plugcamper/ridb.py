@@ -25,6 +25,7 @@ def list_campgrounds(client):
 
 # ---- location grid enumeration (finds campgrounds RIDB does not tag with state or activity) ----
 import math
+from urllib.parse import quote
 
 LOC_URL = ("https://ridb.recreation.gov/api/v1/facilities"
            "?latitude={lat}&longitude={lng}&radius=25&limit=50&offset={offset}")
@@ -62,23 +63,44 @@ def california_grid(spacing_miles=38.0):
     return pts
 
 
+def _keep(f):
+    """A reservable, enabled California campground as a record, or None."""
+    if not (f.get("FacilityTypeDescription") == "Campground" and f.get("Reservable") and f.get("Enabled")):
+        return None
+    lat, lng = _coord(f.get("FacilityLatitude")), _coord(f.get("FacilityLongitude"))
+    if lat is None or lng is None or not in_california(lat, lng):
+        return None
+    return {"id": str(f["FacilityID"]), "name": f["FacilityName"], "lat": lat, "lng": lng}
+
+
+def _walk(client, url_for_offset, found):
+    offset = 0
+    while True:
+        page = client.get_json(url_for_offset(offset), headers=HEADERS)
+        items = page.get("RECDATA", [])
+        total = page["METADATA"]["RESULTS"]["TOTAL_COUNT"]
+        for f in items:
+            rec = _keep(f)
+            if rec:
+                found.setdefault(rec["id"], rec)
+        offset += len(items)
+        if not items or offset >= total:
+            return
+
+
 def list_campgrounds_by_location(client, points):
     found = {}
     for lat, lng in points:
-        offset = 0
-        while True:
-            page = client.get_json(LOC_URL.format(lat=lat, lng=lng, offset=offset), headers=HEADERS)
-            items = page.get("RECDATA", [])
-            total = page["METADATA"]["RESULTS"]["TOTAL_COUNT"]
-            for f in items:
-                if (f.get("FacilityTypeDescription") == "Campground" and f.get("Reservable")
-                        and f.get("Enabled")):
-                    flat, flng = _coord(f.get("FacilityLatitude")), _coord(f.get("FacilityLongitude"))
-                    if flat is None or flng is None or not in_california(flat, flng):
-                        continue
-                    found.setdefault(str(f["FacilityID"]), {"id": str(f["FacilityID"]),
-                                                             "name": f["FacilityName"], "lat": flat, "lng": flng})
-            offset += len(items)
-            if not items or offset >= total:
-                break
+        _walk(client, lambda o, lat=lat, lng=lng: LOC_URL.format(lat=lat, lng=lng, offset=o), found)
+    return list(found.values())
+
+
+QUERY_URL = "https://ridb.recreation.gov/api/v1/facilities?query={q}&limit=50&offset={offset}"
+DEFAULT_QUERIES = ("campground", "resort", "rv")
+
+
+def list_campgrounds_by_query(client, queries):
+    found = {}
+    for q in queries:
+        _walk(client, lambda o, q=q: QUERY_URL.format(q=quote(q), offset=o), found)
     return list(found.values())
