@@ -5,6 +5,7 @@ from plugcamper.limiter import DailyCapReached
 from plugcamper.pipeline import run, parse_args
 
 TODAY = date(2026, 12, 21)
+POINTS = [(38.9, -120.0)]
 
 
 def fac(i, lat=38.0):
@@ -18,7 +19,13 @@ def camp(i, typ, loop="A", hookup=None):
             "CampsiteLongitude": -120.1, "ATTRIBUTES": attrs}
 
 
+def loc_fac(i, lat=38.9, lng=-120.05, typ="Campground"):
+    return {"FacilityID": str(i), "FacilityName": f"C{i}", "FacilityTypeDescription": typ,
+            "FacilityLatitude": lat, "FacilityLongitude": lng, "Reservable": True, "Enabled": True}
+
+
 CAMPS = {
+    "7": [camp(70, "RV ELECTRIC", "A", "50")],
     "1": [camp(10, "RV ELECTRIC", "A", "30"), camp(11, "STANDARD NONELECTRIC", "A")],
     "2": [camp(20, "TENT ONLY NONELECTRIC", "B")],
 }
@@ -32,6 +39,9 @@ class FakeClient:
         self.urls.append(url)
         if self.fail_at is not None and len(self.urls) == self.fail_at:
             raise self.exc
+        if "/facilities?latitude=" in url:
+            items = [loc_fac(1), loc_fac(7), loc_fac(8, typ="Facility")] if "offset=0" in url else []
+            return {"METADATA": {"RESULTS": {"TOTAL_COUNT": 3}}, "RECDATA": items}
         if "/facilities?state=CA" in url:
             items = [fac(1), fac(2), fac(3)] if "offset=0" in url else []
             return {"METADATA": {"RESULTS": {"TOTAL_COUNT": 3}}, "RECDATA": items}
@@ -58,7 +68,7 @@ def by_id(data):
 
 
 def test_full_run_writes_expected_record(tmp_path):
-    res = run(str(tmp_path), FakeClient(), TODAY)
+    res = run(str(tmp_path), FakeClient(), TODAY, grid_points=POINTS)
     assert res["stopped"] is None
     c = by_id(load(tmp_path))["1"]
     assert c["electric_sites"] == 1 and c["types"] == {"RV ELECTRIC": 1, "STANDARD NONELECTRIC": 1}
@@ -70,45 +80,45 @@ def test_full_run_writes_expected_record(tmp_path):
 
 def test_no_unofficial_endpoint_is_called(tmp_path):
     c = FakeClient()
-    run(str(tmp_path), c, TODAY)
+    run(str(tmp_path), c, TODAY, grid_points=POINTS)
     assert all("www.recreation.gov" not in u for u in c.urls)
 
 
 def test_rerun_makes_no_new_requests(tmp_path):
-    run(str(tmp_path), FakeClient(), TODAY)
+    run(str(tmp_path), FakeClient(), TODAY, grid_points=POINTS)
     c2 = FakeClient()
-    run(str(tmp_path), c2, TODAY)
+    run(str(tmp_path), c2, TODAY, grid_points=POINTS)
     assert c2.urls == []
 
 
 def test_chargers_only_for_electric_campgrounds(tmp_path):
     c = FakeClient()
-    run(str(tmp_path), c, TODAY)
-    assert sum("nearest.json" in u for u in c.urls) == 1
+    run(str(tmp_path), c, TODAY, grid_points=POINTS)
+    assert sum("nearest.json" in u for u in c.urls) == 2
     d = by_id(load(tmp_path))
     assert d["2"]["chargers"] == [] and d["2"]["sites"] == []
 
 
 def test_unknown_types_campground_kept_with_unknown(tmp_path):
-    run(str(tmp_path), FakeClient(), TODAY)
+    run(str(tmp_path), FakeClient(), TODAY, grid_points=POINTS)
     c = by_id(load(tmp_path))["3"]
     assert c["types"] == "unknown" and c["electric_sites"] == 0
 
 
 def test_blocked_midrun_saves_progress_and_stops(tmp_path):
-    c = FakeClient(fail_at=3, exc=Blocked("403"))
-    res = run(str(tmp_path), c, TODAY)
+    c = FakeClient(fail_at=4, exc=Blocked("403"))
+    res = run(str(tmp_path), c, TODAY, grid_points=POINTS)
     assert res["stopped"] == "blocked"
     d = by_id(load(tmp_path))
     assert "campsites" in d["1"]["stages_done"] and "campsites" not in d["2"]["stages_done"]
-    assert len(c.urls) == 3
+    assert len(c.urls) == 4
 
 
 def test_daily_cap_stops_and_resumes_next_run(tmp_path):
-    res = run(str(tmp_path), FakeClient(fail_at=3, exc=DailyCapReached("cap")), TODAY)
+    res = run(str(tmp_path), FakeClient(fail_at=4, exc=DailyCapReached("cap")), TODAY, grid_points=POINTS)
     assert res["stopped"] == "daily_cap"
     c2 = FakeClient()
-    res2 = run(str(tmp_path), c2, date(2026, 12, 22))
+    res2 = run(str(tmp_path), c2, date(2026, 12, 22), grid_points=POINTS)
     assert res2["stopped"] is None
     assert not any("/facilities?state=CA" in u for u in c2.urls)
     assert not any("/facilities/1/campsites" in u for u in c2.urls)
@@ -119,3 +129,22 @@ def test_cli_flags_override_limits():
     assert a.min_interval == 2.0 and a.daily_cap == 2000
     d = parse_args([])
     assert d.min_interval == 5.0 and d.daily_cap == 300 and d.data == "data"
+
+
+def test_grid_adds_missing_campground_without_duplicates(tmp_path):
+    run(str(tmp_path), FakeClient(), TODAY, grid_points=POINTS)
+    d = load(tmp_path)
+    ids = [c["id"] for c in d["campgrounds"]]
+    assert sorted(ids) == ["1", "2", "3", "7"] and len(ids) == len(set(ids))
+    c7 = by_id(d)["7"]
+    assert c7["electric_sites"] == 1 and c7["sites"][0]["amps"] == 50
+    assert set(c7["stages_done"]) == {"campsites", "chargers"}
+
+
+def test_grid_stage_on_existing_dataset_fetches_only_new_campgrounds(tmp_path):
+    run(str(tmp_path), FakeClient(), TODAY, stages=("enumerate", "campsites", "chargers"))
+    c2 = FakeClient()
+    run(str(tmp_path), c2, TODAY, grid_points=POINTS)
+    assert len(c2.urls) == 3  # one grid page, campsites for 7, chargers for 7
+    assert not any("/facilities/1/campsites" in u for u in c2.urls)
+    assert "7" in by_id(load(tmp_path))

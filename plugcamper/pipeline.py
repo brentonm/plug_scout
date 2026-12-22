@@ -7,9 +7,9 @@ from plugcamper.chargers import nearby_chargers
 from plugcamper.client import Blocked, Client
 from plugcamper.campsites import fetch_campsites
 from plugcamper.limiter import DailyCapReached, Limiter
-from plugcamper.ridb import list_campgrounds
+from plugcamper.ridb import california_grid, list_campgrounds, list_campgrounds_by_location
 
-STAGES = ("enumerate", "campsites", "chargers")
+STAGES = ("enumerate", "grid", "campsites", "chargers")
 
 
 def _load(path):
@@ -36,7 +36,7 @@ def _charger_point(c):
     return None
 
 
-def run(data_dir, client, today, stages=STAGES):
+def run(data_dir, client, today, stages=STAGES, grid_points=None):
     os.makedirs(data_dir, exist_ok=True)
     path = os.path.join(data_dir, "campgrounds.json")
     data = _load(path)
@@ -47,6 +47,15 @@ def run(data_dir, client, today, stages=STAGES):
                                         sites=[], chargers=[], stages_done=[])
                                    for c in list_campgrounds(client)]
             data["enumerated"] = True
+            _save(path, data)
+        if "grid" in stages and not data.get("grid_enumerated"):
+            have = {c["id"] for c in data["campgrounds"]}
+            points = california_grid() if grid_points is None else grid_points
+            for c in list_campgrounds_by_location(client, points):
+                if c["id"] not in have:
+                    data["campgrounds"].append(dict(c, types=None, electric_sites=0, amps_counts={},
+                                                    sites=[], chargers=[], stages_done=[]))
+            data["grid_enumerated"] = True
             _save(path, data)
         if "campsites" in stages:
             for c in data["campgrounds"]:
