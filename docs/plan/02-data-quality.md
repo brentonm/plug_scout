@@ -1,6 +1,6 @@
 ---
 title: Plug Camper - First run and data quality
-status: switched to RIDB campsites endpoint, rerun in progress
+status: run complete, enumeration gap found
 created: 2026-12-21
 tags: [plug-camper, research, data]
 ---
@@ -48,3 +48,26 @@ Largest so far: Dogwood (18 electric sites, 12 at 30 A and 6 at 50 A), Sycamore 
 Caveats: this is the first half of RIDB's list, so resort-style campgrounds such as RV Village at Camp Richardson (98 electric sites) are probably still to come, and the electric share will likely rise. Amperage is missing for a large share of electric sites (12 of 43, about 28 percent), mostly cabins and a few campgrounds. A hookup of 100 A or 15 A shows up, so plug inference only covers 20, 30 and 50 A.
 
 Remaining at the default limits: about 1 more day for campsites, plus a few days' worth of chargers requests, so about 2 more days. With `--min-interval 2 --daily-cap 1000` it would finish in roughly 15 minutes.
+
+## Final result, official RIDB run (finished 2026-12-22)
+All 391 campgrounds fetched at 2 seconds apart (about 600 requests in total over two days). No blocks, no errors, no unknown site types.
+
+| Measure | Result |
+|---|---|
+| Campgrounds in the list | 391 |
+| Campgrounds with electric sites | 24 (6 percent), 169 electric sites |
+| Electric sites by amps | 30 A: 86, 50 A: 60, unknown: 17, 20 A: 3, 15 A: 2, 100 A: 1 |
+| Electric sites with a known amp value | 152 of 169 (90 percent) |
+| Electric campgrounds where every electric site has amps | 13 of 24 |
+| Electric campgrounds with no amp data at all | 11 of 24 (mostly cabins and small sites) |
+| Electric campgrounds with a public charger within 10 miles | 12 of 24 (10 with DC fast), nearest one 0.4 to 8.6 miles, median 2.4 |
+| Electric campgrounds missing coordinates | 0 |
+
+Largest: Codorniz Recreation Area (33: 21 at 50 A, 12 at 30 A), Serrano (27 at 30 A), Island Park (21), Dogwood (18), Furnace Creek (17 at 50 A).
+
+Success test from the design: amperage is known for 90 percent of electric sites, so the data is good enough to build on.
+
+## Enumeration gap (important)
+The list comes from RIDB with `state=CA&activity=CAMPING`. Two campgrounds found earlier through the website, RV Village at Camp Richardson (98 electric sites) and Meeks Bay Resort, are in RIDB as reservable, enabled campgrounds but have **no address and no activities recorded**, so that query never returns them. They are resort-style, concessionaire-run campgrounds, exactly the kind most likely to have hookups, so the electric count above is probably too low.
+
+Likely fix: enumerate by location (latitude, longitude and radius across California, filtering to type `Campground` and reservable) instead of by state and activity. Needs a test-first change to `plugcamper/ridb.py`, a grid of search points, and a re-run for the newly found campgrounds only (the 391 are cached).
