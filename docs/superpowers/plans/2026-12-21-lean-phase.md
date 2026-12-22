@@ -1,5 +1,7 @@
 # Plug Camper Lean Phase Implementation Plan
 
+> **Amended 2026-12-21:** Tasks 5 and 6 were replaced by one task using the official RIDB campsites endpoint (`plugcamper/campsites.py`, `fetch_campsites`), and the unofficial endpoints are no longer used. See the Source change section of the spec and the ledger rulings.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build a slow, resumable data pass that lists California Recreation.gov campgrounds with electric sites (amps known, inferred or unknown, plus nearby public chargers) and a private static page to browse it.

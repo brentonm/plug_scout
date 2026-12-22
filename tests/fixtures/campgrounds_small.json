@@ -1,0 +1,164 @@
+{
+ "generated": "2026-12-21",
+ "enumerated": true,
+ "campgrounds": [
+  {
+   "id": "1",
+   "name": "Alpha RV",
+   "lat": 38.9,
+   "lng": -120.0,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "2",
+   "name": "Beta Resort",
+   "lat": 39.1,
+   "lng": -120.2,
+   "types": {
+    "RV ELECTRIC": 5
+   },
+   "electric_sites": 5,
+   "sites": [
+    {
+     "site_id": "20",
+     "loop": "A",
+     "amps": 50,
+     "amps_status": "known",
+     "plug": "14-50",
+     "plug_status": "inferred",
+     "water": false
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "50": 5
+   }
+  },
+  {
+   "id": "3",
+   "name": "Gamma Cabins",
+   "lat": null,
+   "lng": null,
+   "types": {
+    "CABIN ELECTRIC": 3
+   },
+   "electric_sites": 3,
+   "sites": [
+    {
+     "site_id": "30",
+     "loop": "A",
+     "amps": null,
+     "amps_status": "unknown",
+     "plug": null,
+     "plug_status": "unknown",
+     "water": null
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "unknown": 3
+   }
+  },
+  {
+   "id": "4",
+   "name": "Delta Tents",
+   "lat": 38.0,
+   "lng": -119.0,
+   "types": {
+    "TENT ONLY NONELECTRIC": 12
+   },
+   "electric_sites": 0,
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "index"
+   ],
+   "amps_counts": {}
+  },
+  {
+   "id": "5",
+   "name": "Epsilon Unknown",
+   "lat": 37.0,
+   "lng": -119.5,
+   "types": "unknown",
+   "electric_sites": 0,
+   "sites": [],
+   "chargers": [],
+   "stages_done": [
+    "index"
+   ],
+   "amps_counts": {}
+  },
+  {
+   "id": "6",
+   "name": "Zeta Mixed",
+   "lat": 38.5,
+   "lng": -119.8,
+   "types": {
+    "RV ELECTRIC": 5
+   },
+   "electric_sites": 5,
+   "amps_counts": {
+    "30": 4,
+    "50": 1
+   },
+   "sites": [
+    {
+     "site_id": "60",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": null
+    }
+   ],
+   "chargers": [],
+   "stages_done": [
+    "campsites",
+    "chargers"
+   ]
+  }
+ ]
+}
