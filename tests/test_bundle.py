@@ -30,5 +30,5 @@ def test_bundle_data_is_array_with_one_record_per_line(tmp_path):
 
 def test_bundle_index_has_search_meta_and_title(tmp_path):
     html = (build(tmp_path) / "index.html").read_text()
-    assert html.startswith("<!DOCTYPE html>") and "<title>Plug Camper</title>" in html
+    assert html.startswith("<!DOCTYPE html>") and "<title>Plug Scout</title>" in html
     assert '<meta name="claude:search" content="' in html

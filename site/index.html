@@ -3,14 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plug Camper</title>
-<meta name="claude:search" content="A filterable list and map of California campgrounds on Recreation.gov that have electric hookups. Each campground shows how many electric sites it has, the amperage, the likely plug type and the distance to the nearest public EV charger, with links to book on Recreation.gov. Plain cards on a light green page, built for an EV owner planning a camping trip. Also called an EV camping finder or campsite power guide.">
+<title>Plug Scout</title>
+<meta name="claude:search" content="Plug Scout is a field guide to California campgrounds on Recreation.gov that have electric hookups for EV charging. Filter by amperage, see likely plug type and the nearest public chargers, then jump to Recreation.gov to book. Styled like a merit-badge field manual: forest green, khaki and a lightning-bolt badge. Also called an EV camping finder or campsite power guide.">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>Plug Camper</h1>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Plug Scout badge">
+      <circle cx="32" cy="32" r="29" fill="#f2b705" stroke="#fff6dc" stroke-width="3" stroke-dasharray="4 3"/>
+      <path d="M6 48 L24 22 L33 36 L40 27 L58 48 Z" fill="#1e3a2b"/>
+      <path d="M35 8 L21 33 H31 L28 52 L44 24 H34 Z" fill="#fff6dc" stroke="#1e3a2b" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <h1>Plug Scout</h1>
+      <p class="tagline">Arrive charged. A field guide to campsite power.</p>
+    </div>
+  </div>
   <div class="filters">
     <label><input type="checkbox" id="electricOnly" checked> Electric sites only</label>
     <label>Minimum amps
@@ -26,7 +36,7 @@
 </main>
 <footer>
   <p>Data source: <a href="https://www.recreation.gov">Recreation.gov</a>. Campground list: data source: ridb.recreation.gov. Chargers: <a href="https://afdc.energy.gov/stations">Alternative Fuels Data Center</a>. Map: &copy; OpenStreetMap contributors.</p>
-  <p>Personal research tool, not affiliated with Recreation.gov. Plug types are inferred from amperage. Always confirm EV charging is allowed with the campground.</p>
+  <p>Personal research tool, not affiliated with Recreation.gov, Rivian, Tesla or the Boy Scouts of America. Plug types are inferred from amperage. Always confirm EV charging is allowed with the campground.</p>
 </footer>
 <script src="vendor/leaflet/leaflet.js"></script>
 <script src="filter.js"></script>

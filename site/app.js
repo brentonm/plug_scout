@@ -34,7 +34,10 @@
   function row(c) {
     var typeNote = c.types === 'unknown' ? 'site types unknown' : c.electric_sites + ' electric sites';
     var bits = [typeNote, ampsText(c), nearestCharger(c)].filter(Boolean).map(esc).join(' &middot; ');
-    return '<li class="row" data-id="' + esc(c.id) + '"><span class="name">' + esc(c.name) + '</span>' +
+    var amps = PlugFilter.bestAmps(c);
+    var badge = '<span class="badge ' + (amps >= 50 ? 'b50' : amps >= 30 ? 'b30' : 'b0') + '" aria-hidden="true">' +
+      (amps ? amps + 'A' : '?') + '</span>';
+    return '<li class="row" data-id="' + esc(c.id) + '">' + badge + '<span class="name">' + esc(c.name) + '</span>' +
       '<span class="meta">' + bits + '</span>' +
       '<a class="book" href="https://www.recreation.gov/camping/campgrounds/' + encodeURIComponent(c.id) +
       '" target="_blank" rel="noopener">View on Recreation.gov</a>' + mapsLink(c) + '</li>';
