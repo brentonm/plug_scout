@@ -18,7 +18,7 @@ Use a separate key from fabscout's. In the server terminal:
     ssh-keygen -t ed25519 -f ~/.ssh/plugscout_deploy -N "" -C "plugscout server"
     cat ~/.ssh/plugscout_deploy.pub
 
-On GitHub: repository `plug_camper`, Settings, Deploy keys, Add deploy key. Paste the line. Leave
+On GitHub: repository `plug_scout`, Settings, Deploy keys, Add deploy key. Paste the line. Leave
 **Allow write access** unticked. Then add a host alias so both keys work side by side:
 
     printf 'Host github-plugscout\n  HostName github.com\n  IdentityFile ~/.ssh/plugscout_deploy\n  IdentitiesOnly yes\n' >> ~/.ssh/config
@@ -28,20 +28,20 @@ On GitHub: repository `plug_camper`, Settings, Deploy keys, Add deploy key. Past
 A message saying you are authenticated (even "no shell access") means it works.
 
 ## 3. Clone the repo
-    git clone -b main git@github-plugscout:brentonm/plug_camper.git ~/plug_camper
+    git clone -b main git@github-plugscout:brentonm/plug_scout.git ~/plug_scout
 
 ## 4. First run, by hand
-    bash ~/plug_camper/deploy/plugscout_sync.sh
+    bash ~/plug_scout/deploy/plugscout_sync.sh
     cat ~/plugscout-logs/sync.log
 
 Expect a line `deployed <commit> to ...`. Open `https://apps.brentonm.com/plugscout/`. If the web
-folder is elsewhere, run it as `PLUGSCOUT_WEBROOT=/path/to/plugscout bash ~/plug_camper/deploy/plugscout_sync.sh`.
+folder is elsewhere, run it as `PLUGSCOUT_WEBROOT=/path/to/plugscout bash ~/plug_scout/deploy/plugscout_sync.sh`.
 `python3` must be version 3.6 or newer (the server default is fine).
 
 ## 5. Schedule it
 cPanel, **Cron Jobs**, add every 15 minutes (`*/15 * * * *`):
 
-    /bin/bash $HOME/plug_camper/deploy/plugscout_sync.sh
+    /bin/bash $HOME/plug_scout/deploy/plugscout_sync.sh
 
 If you set `PLUGSCOUT_WEBROOT`, put it in front of the command in the cron line.
 

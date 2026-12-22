@@ -1,16 +1,16 @@
 #!/bin/bash
 # Run by cron on the web host, for example every 15 minutes:
-#   */15 * * * * /bin/bash $HOME/plug_camper/deploy/plugscout_sync.sh
+#   */15 * * * * /bin/bash $HOME/plug_scout/deploy/plugscout_sync.sh
 # Pulls origin main, and when it moved (or the site folder is missing) rebuilds the
 # static Plug Scout site and swaps it into the web folder. Needs git and python3 only.
 # Output goes to ~/plugscout-logs/sync.log.
 #
 # Settings (environment variables, all optional):
-#   PLUGSCOUT_REPO     clone of this repository       default $HOME/plug_camper
+#   PLUGSCOUT_REPO     clone of this repository       default $HOME/plug_scout
 #   PLUGSCOUT_WEBROOT  folder the site is served from default $HOME/apps.brentonm.com/plugscout
 #   PLUGSCOUT_PYTHON   python to build with           default python3
 #   PLUGSCOUT_LOGDIR   where the log and last deploy are kept  default $HOME/plugscout-logs
-REPO=${PLUGSCOUT_REPO:-$HOME/plug_camper}
+REPO=${PLUGSCOUT_REPO:-$HOME/plug_scout}
 WEBROOT=${PLUGSCOUT_WEBROOT:-$HOME/apps.brentonm.com/plugscout}
 PY=${PLUGSCOUT_PYTHON:-python3}
 LOGDIR=${PLUGSCOUT_LOGDIR:-$HOME/plugscout-logs}
