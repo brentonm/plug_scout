@@ -16,7 +16,7 @@ def build(tmp_path):
 def test_bundle_has_page_files_and_leaflet(tmp_path):
     out = build(tmp_path)
     for p in ("index.html", "app.js", "filter.js", "style.css", "vendor/leaflet/leaflet.js",
-              "vendor/leaflet/leaflet.css", "data/campgrounds.json"):
+              "vendor/leaflet/leaflet.css", "vendor/markercluster/leaflet.markercluster.js", "data/campgrounds.json"):
         assert (out / p).exists(), p
 
 

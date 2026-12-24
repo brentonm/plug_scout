@@ -75,6 +75,9 @@ main { display: grid; grid-template-columns: 1fr; gap: 14px; padding: 14px 12px;
   background: var(--bolt); border: 2px solid var(--forest); box-shadow: 0 2px 5px rgba(0,0,0,.35); }
 .pin.b30 { background: #d9c36a; }
 .pin.b0 { background: var(--khaki); color: #6b6a55; }
+.cluster { display: grid; place-items: center; border-radius: 50%; background: var(--forest); color: #fff6dc; font-weight: 800; font-size: .95rem;
+  border: 3px solid var(--bolt); box-shadow: 0 0 0 3px rgba(30,58,43,.35), 0 3px 8px rgba(0,0,0,.35); }
+.cluster span { line-height: 1; }
 .geo-label { white-space: nowrap; pointer-events: none; transform: translate(-50%, -50%); width: auto !important; height: auto !important; }
 .geo-label.city { font-size: .72rem; color: #4a4a3c; text-shadow: 0 0 3px #f0e8cc, 0 0 3px #f0e8cc, 0 0 3px #f0e8cc; font-weight: 600; }
 .geo-label.state { font-size: .72rem; letter-spacing: .3em; color: #8d9a8f; font-weight: 700; }

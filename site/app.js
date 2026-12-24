@@ -6,7 +6,14 @@
   window.__plugMap = map;
   map.createPane('basemap').style.zIndex = 150;
   map.createPane('labels').style.zIndex = 450;
-  var markers = L.layerGroup().addTo(map);
+  var markers = L.markerClusterGroup({
+    maxClusterRadius: 48, showCoverageOnHover: false, spiderfyOnMaxZoom: true, removeOutsideVisibleBounds: true,
+    iconCreateFunction: function (cl) {
+      var n = cl.getChildCount();
+      var size = n < 10 ? 38 : n < 30 ? 46 : 54;
+      return L.divIcon({ className: 'cluster', html: '<span>' + n + '</span>', iconSize: [size, size] });
+    }
+  }).addTo(map);
 
   var PLACES = [
     ['state', 'NEVADA', 39.3, -116.9], ['state', 'OREGON', 41.95, -121.2], ['state', 'ARIZONA', 34.4, -113.7],
@@ -132,7 +139,7 @@
     if (!li) return;
     activate(li.getAttribute('data-id'), false);
     var m = markerById[li.getAttribute('data-id')];
-    if (m) { map.setView(m.getLatLng(), Math.max(map.getZoom(), 9)); m.openPopup(); }
+    if (m) markers.zoomToShowLayer(m, function () { m.openPopup(); });
   });
 
   ['electricOnly', 'minAmps', 'sort'].forEach(function (id) { document.getElementById(id).addEventListener('change', render); });

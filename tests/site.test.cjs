@@ -168,3 +168,24 @@ test('city labels hide when zoomed far out', async () => {
   await page.waitForFunction(() => !document.getElementById('map').classList.contains('zoom-far'));
   assert.strictEqual(await page.locator('.geo-label.city').first().isVisible(), true);
 });
+
+test('nearby pins group into a numbered cluster that opens when clicked', async () => {
+  const page = await open({}, '/tests/fixtures/campgrounds_cluster.json');
+  await page.waitForSelector('.cluster', { state: 'attached' });
+  assert.strictEqual(await page.getAttribute('#map', 'data-markers'), '6');
+  assert.strictEqual((await page.textContent('.cluster')).trim(), '5');
+  assert.strictEqual(await page.locator('.pin').count(), 1);
+  await page.waitForTimeout(800);
+  const box = await page.locator('.cluster').boundingBox();
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+  await page.waitForFunction(() => document.querySelectorAll('.pin').length >= 3, null, { timeout: 5000 });
+});
+
+test('clicking a card opens its pin even inside a cluster', async () => {
+  const page = await open({}, '/tests/fixtures/campgrounds_cluster.json');
+  await page.waitForSelector('.cluster', { state: 'attached' });
+  await page.waitForTimeout(800);
+  await page.click('.row[data-id="102"] .name');
+  await page.waitForSelector('.leaflet-popup');
+  assert.match(await page.textContent('.leaflet-popup'), /Cluster Camp 2/);
+});
