@@ -5,40 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plug Scout</title>
 <meta name="claude:search" content="Plug Scout is a field guide to California campgrounds on Recreation.gov that have electric hookups for EV charging. Filter by amperage, see likely plug type and the nearest public chargers, then jump to Recreation.gov to book. Styled like a merit-badge field manual: forest green, khaki and a lightning-bolt badge. Also called an EV camping finder or campsite power guide.">
+<meta name="theme-color" content="#1e3a2b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="brand">
-    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Plug Scout badge">
-      <circle cx="32" cy="32" r="29" fill="#f2b705" stroke="#fff6dc" stroke-width="3" stroke-dasharray="4 3"/>
-      <path d="M6 48 L24 22 L33 36 L40 27 L58 48 Z" fill="#1e3a2b"/>
-      <path d="M35 8 L21 33 H31 L28 52 L44 24 H34 Z" fill="#fff6dc" stroke="#1e3a2b" stroke-width="2" stroke-linejoin="round"/>
-    </svg>
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Plug Scout emblem"><circle cx="32" cy="32" r="30" fill="#1e3a2b"/>
+  <circle cx="32" cy="32" r="27.5" fill="none" stroke="#f2b705" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>
+  <g fill="#f2b705">
+    <!-- center petal -->
+    <path d="M32 6 C37.5 12 39 20 36.5 28 C35.5 31.5 33.5 34.5 32 37.5 C30.5 34.5 28.5 31.5 27.5 28 C25 20 26.5 12 32 6 Z"/>
+    <!-- side petals, mirrored -->
+    <g id="plugscout-petal"><path d="M29.5 37 C24.5 36.5 22.5 31 19.5 26 C17 22 13 20.5 10 22 C7 23.5 6.5 28 9.5 31 C10.5 32 12 32 12.5 30.8 C11.8 28.5 13 27 15 28 C18 29.5 19.5 34 25 36.2 Z"/></g>
+    <use href="#plugscout-petal" transform="translate(64 0) scale(-1 1)"/>
+    <!-- band -->
+    <rect x="22" y="38.2" width="20" height="4.2" rx="1.6"/>
+    <circle cx="32" cy="40.3" r="1.1" fill="#1e3a2b"/>
+    <!-- tail leaves -->
+    <path d="M32 43.5 C30.5 47 28.5 49.5 25 50.5 C26 53 29 54 32 52.5 C35 54 38 53 39 50.5 C35.5 49.5 33.5 47 32 43.5 Z"/>
+  </g>
+  <path d="M34 11 L28 25 H32.2 L30.4 34.5 L37.4 20 H33 Z" fill="#1e3a2b"/></svg>
     <div>
       <h1>Plug Scout</h1>
       <p class="tagline">Arrive charged. A field guide to campsite power.</p>
     </div>
   </div>
   <div class="filters">
-    <label><input type="checkbox" id="electricOnly" checked> Electric sites only</label>
-    <label>Minimum amps
+    <input id="q" type="search" placeholder="Search by name" aria-label="Search campgrounds by name" autocomplete="off">
+    <label class="switch"><input type="checkbox" id="electricOnly" checked><span class="track"></span><span>Electric sites only</span></label>
+    <label class="field"><span>Min amps</span>
       <select id="minAmps"><option value="0">Any</option><option value="30">30+</option><option value="50">50</option></select>
     </label>
-    <span id="status" aria-live="polite"></span>
+    <label class="field"><span>Sort</span>
+      <select id="sort"><option value="amps">Most amps</option><option value="charger">Nearest charger</option><option value="name">Name</option></select>
+    </label>
   </div>
+  <p class="summary"><strong id="count" aria-live="polite">Loading&hellip;</strong> <span id="status"></span></p>
 </header>
 <main>
   <div id="map" data-markers="0"></div>
   <p id="empty" hidden>No campgrounds match these filters.</p>
-  <ul id="list"></ul>
+  <ul id="list" aria-label="Campgrounds"></ul>
 </main>
 <footer>
-  <p>Data source: <a href="https://www.recreation.gov">Recreation.gov</a>. Campground list: data source: ridb.recreation.gov. Chargers: <a href="https://afdc.energy.gov/stations">Alternative Fuels Data Center</a>. Map: &copy; OpenStreetMap contributors.</p>
-  <p>Personal research tool, not affiliated with Recreation.gov, Rivian, Tesla or the Boy Scouts of America. Plug types are inferred from amperage. Always confirm EV charging is allowed with the campground.</p>
+  <p>Data source: <a href="https://www.recreation.gov">Recreation.gov</a>. Campground list: data source: ridb.recreation.gov. Chargers: <a href="https://afdc.energy.gov/stations">Alternative Fuels Data Center</a>. Map: &copy; OpenStreetMap contributors. Basemap: Natural Earth and US Census Bureau.</p>
+  <p>Plug types are inferred from amperage. Always confirm EV charging is allowed with the campground.</p>
 </footer>
 <script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/markercluster/leaflet.markercluster.js"></script>
 <script src="filter.js"></script>
 <script src="app.js"></script>
 </body>

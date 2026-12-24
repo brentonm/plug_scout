@@ -1,0 +1,232 @@
+{
+ "campgrounds": [
+  {
+   "id": "100",
+   "name": "Cluster Camp 0",
+   "lat": 38.9,
+   "lng": -120.0,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "101",
+   "name": "Cluster Camp 1",
+   "lat": 38.902,
+   "lng": -119.998,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "102",
+   "name": "Cluster Camp 2",
+   "lat": 38.903999999999996,
+   "lng": -119.996,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "103",
+   "name": "Cluster Camp 3",
+   "lat": 38.906,
+   "lng": -119.994,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "104",
+   "name": "Cluster Camp 4",
+   "lat": 38.908,
+   "lng": -119.992,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  },
+  {
+   "id": "200",
+   "name": "Lone Camp",
+   "lat": 36.0,
+   "lng": -118.0,
+   "types": {
+    "RV ELECTRIC": 10
+   },
+   "electric_sites": 10,
+   "sites": [
+    {
+     "site_id": "10",
+     "loop": "A",
+     "amps": 30,
+     "amps_status": "known",
+     "plug": "TT-30",
+     "plug_status": "inferred",
+     "water": true
+    }
+   ],
+   "chargers": [
+    {
+     "name": "Tesla SC",
+     "miles": 2.0,
+     "network": "Tesla",
+     "dc_fast_ports": 8,
+     "level2_ports": 0
+    }
+   ],
+   "stages_done": [
+    "index",
+    "details",
+    "chargers"
+   ],
+   "amps_counts": {
+    "30": 10
+   }
+  }
+ ]
+}

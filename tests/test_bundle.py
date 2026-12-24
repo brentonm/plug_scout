@@ -16,7 +16,7 @@ def build(tmp_path):
 def test_bundle_has_page_files_and_leaflet(tmp_path):
     out = build(tmp_path)
     for p in ("index.html", "app.js", "filter.js", "style.css", "vendor/leaflet/leaflet.js",
-              "vendor/leaflet/leaflet.css", "data/campgrounds.json"):
+              "vendor/leaflet/leaflet.css", "vendor/markercluster/leaflet.markercluster.js", "data/campgrounds.json"):
         assert (out / p).exists(), p
 
 
@@ -32,3 +32,7 @@ def test_bundle_index_has_search_meta_and_title(tmp_path):
     html = (build(tmp_path) / "index.html").read_text()
     assert html.startswith("<!DOCTYPE html>") and "<title>Plug Scout</title>" in html
     assert '<meta name="claude:search" content="' in html
+
+
+def test_bundle_includes_basemap(tmp_path):
+    assert (build(tmp_path) / "basemap.json").exists()

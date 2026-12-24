@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#1e3a2b"/>
+  <circle cx="32" cy="32" r="27.5" fill="none" stroke="#f2b705" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>
+  <g fill="#f2b705">
+    <!-- center petal -->
+    <path d="M32 6 C37.5 12 39 20 36.5 28 C35.5 31.5 33.5 34.5 32 37.5 C30.5 34.5 28.5 31.5 27.5 28 C25 20 26.5 12 32 6 Z"/>
+    <!-- side petals, mirrored -->
+    <g id="sp"><path d="M29.5 37 C24.5 36.5 22.5 31 19.5 26 C17 22 13 20.5 10 22 C7 23.5 6.5 28 9.5 31 C10.5 32 12 32 12.5 30.8 C11.8 28.5 13 27 15 28 C18 29.5 19.5 34 25 36.2 Z"/></g>
+    <use href="#sp" transform="translate(64 0) scale(-1 1)"/>
+    <!-- band -->
+    <rect x="22" y="38.2" width="20" height="4.2" rx="1.6"/>
+    <circle cx="32" cy="40.3" r="1.1" fill="#1e3a2b"/>
+    <!-- tail leaves -->
+    <path d="M32 43.5 C30.5 47 28.5 49.5 25 50.5 C26 53 29 54 32 52.5 C35 54 38 53 39 50.5 C35.5 49.5 33.5 47 32 43.5 Z"/>
+  </g>
+  <path d="M34 11 L28 25 H32.2 L30.4 34.5 L37.4 20 H33 Z" fill="#1e3a2b"/>
+</svg>

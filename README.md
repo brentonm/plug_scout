@@ -7,4 +7,4 @@ Arrive charged. A field guide to California campgrounds with electric hookups, b
 - Rebuild the data: `python3 -m plugcamper.pipeline` (needs RIDB and NLR keys, resumable, rate limited)
 - Tests: `python3 -m pytest` and `node --test tests/site.test.cjs`
 
-Data source: ridb.recreation.gov. Not affiliated with Recreation.gov, Rivian, Tesla or the Boy Scouts of America.
+Data source: ridb.recreation.gov.
