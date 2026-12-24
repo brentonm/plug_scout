@@ -61,7 +61,7 @@ test('missing coordinates are in the list but not on the map', async () => {
 
 test('electric-only off shows all campgrounds, including unknown types', async () => {
   const page = await open();
-  await page.uncheck('#electricOnly');
+  await page.click('label.switch');
   assert.strictEqual((await names(page)).length, 6);
   assert.match(await page.textContent('.row[data-id="5"]'), /site types unknown/i);
 });
@@ -106,4 +106,46 @@ test('default data path works when served from the page folder or one level up',
   await page.goto(`${base}/site/index.html`);
   await page.waitForSelector('#status[data-ready="1"]');
   assert.ok((await names(page)).length > 10);
+});
+
+test('default sort puts the most amps first and unknown amps last', async () => {
+  const page = await open();
+  assert.deepStrictEqual(await names(page), ['Beta Resort', 'Zeta Mixed', 'Alpha RV', 'Gamma Cabins']);
+});
+
+test('sort by nearest charger and by name', async () => {
+  const page = await open();
+  await page.selectOption('#sort', 'charger');
+  assert.strictEqual((await names(page))[0], 'Alpha RV');
+  await page.selectOption('#sort', 'name');
+  assert.deepStrictEqual(await names(page), ['Alpha RV', 'Beta Resort', 'Gamma Cabins', 'Zeta Mixed']);
+});
+
+test('name search narrows the list and the count', async () => {
+  const page = await open();
+  assert.match(await page.textContent('#count'), /^4 campgrounds/);
+  await page.fill('#q', 'RES');
+  assert.deepStrictEqual(await names(page), ['Beta Resort']);
+  assert.match(await page.textContent('#count'), /^1 campground\b/);
+});
+
+test('rows show chips, with DC fast called out', async () => {
+  const page = await open();
+  const t = await page.textContent('.row[data-id="1"]');
+  assert.match(t, /10 electric sites/);
+  assert.match(t, /DC fast/);
+  assert.strictEqual(await page.$('.row[data-id="2"] .chip.charger'), null);
+});
+
+test('clicking a map pin highlights its card', async () => {
+  const page = await open();
+  await page.locator('.pin').first().click({ force: true });
+  assert.strictEqual(await page.locator('.row.active').count(), 1);
+});
+
+test('favicon and logo are present', async () => {
+  const page = await open();
+  assert.strictEqual(await page.getAttribute('link[rel="icon"]', 'href'), 'favicon.svg');
+  assert.ok(await page.$('header svg.logo'));
+  assert.strictEqual((await page.request.get(`${base}/site/favicon.svg`)).status(), 200);
 });
