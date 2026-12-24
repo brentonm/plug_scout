@@ -3,7 +3,40 @@
   var candidates = params.get('data') ? [params.get('data')] : ['data/campgrounds.json', '../data/campgrounds.json'];
   var map = L.map('map', { zoomControl: true }).setView([37.5, -119.5], 6);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  window.__plugMap = map;
+  map.createPane('basemap').style.zIndex = 150;
+  map.createPane('labels').style.zIndex = 450;
   var markers = L.layerGroup().addTo(map);
+
+  var PLACES = [
+    ['state', 'NEVADA', 39.3, -116.9], ['state', 'OREGON', 41.95, -121.2], ['state', 'ARIZONA', 34.4, -113.7],
+    ['state', 'MEXICO', 31.95, -115.6], ['state', 'PACIFIC OCEAN', 36.2, -124.6],
+    ['city', 'San Francisco', 37.77, -122.42], ['city', 'Los Angeles', 34.05, -118.24], ['city', 'San Diego', 32.72, -117.16],
+    ['city', 'Sacramento', 38.58, -121.49], ['city', 'Fresno', 36.74, -119.79], ['city', 'Redding', 40.59, -122.39],
+    ['city', 'Bakersfield', 35.37, -119.02], ['city', 'Eureka', 40.8, -124.16], ['city', 'Mammoth Lakes', 37.65, -118.97],
+    ['city', 'Palm Springs', 33.83, -116.55], ['city', 'Santa Barbara', 34.42, -119.7], ['city', 'Lake Tahoe', 39.1, -120.03],
+    ['city', 'Reno', 39.53, -119.81], ['city', 'Las Vegas', 36.17, -115.14]
+  ];
+  PLACES.forEach(function (p) {
+    L.marker([p[2], p[3]], { pane: 'labels', interactive: false, keyboard: false,
+      icon: L.divIcon({ className: 'geo-label ' + p[0], html: p[1], iconSize: null }) }).addTo(map);
+  });
+  function zoomClass() { document.getElementById('map').classList.toggle('zoom-far', map.getZoom() < 7); }
+  map.on('zoomend', zoomClass);
+  zoomClass();
+
+  fetch('basemap.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d) return;
+    var base = { pane: 'basemap', interactive: false };
+    function add(fc, style) { L.geoJSON(fc, Object.assign({}, base, { style: style })).addTo(map); }
+    add(d.neighbors, function () { return { color: '#cfc7a8', weight: 0.7, fillColor: '#e2dcc6', fillOpacity: 1 }; });
+    add(d.counties, function () { return { color: '#cdbf95', weight: 0.8, fillColor: '#f0e8cc', fillOpacity: 1 }; });
+    add(d.lakes, function () { return { color: '#9cbccb', weight: 0.8, fillColor: '#cfe0e6', fillOpacity: 1 }; });
+    add(d.rivers, function () { return { color: '#a9c5d1', weight: 1.1, fill: false }; });
+    add(d.roads, function (f) {
+      return f.properties.t === 'major' ? { color: '#d9a441', weight: 2, fill: false } : { color: '#e5cf98', weight: 0.9, opacity: 0.8, fill: false };
+    });
+  }).catch(function () {});
   var markerById = {};
   var all = [];
 

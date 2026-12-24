@@ -32,3 +32,7 @@ def test_bundle_index_has_search_meta_and_title(tmp_path):
     html = (build(tmp_path) / "index.html").read_text()
     assert html.startswith("<!DOCTYPE html>") and "<title>Plug Scout</title>" in html
     assert '<meta name="claude:search" content="' in html
+
+
+def test_bundle_includes_basemap(tmp_path):
+    assert (build(tmp_path) / "basemap.json").exists()

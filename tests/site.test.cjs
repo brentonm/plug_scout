@@ -149,3 +149,22 @@ test('favicon and logo are present', async () => {
   assert.ok(await page.$('header svg.logo'));
   assert.strictEqual((await page.request.get(`${base}/site/favicon.svg`)).status(), 200);
 });
+
+test('map draws a built-in California basemap without any map tiles', async () => {
+  const page = await open();
+  await page.waitForSelector('.leaflet-basemap-pane path', { state: 'attached' });
+  assert.ok((await page.locator('.leaflet-basemap-pane path').count()) > 100);
+  assert.ok((await page.locator('.geo-label.state').count()) >= 3);
+  assert.match(await page.textContent('footer'), /Natural Earth/);
+});
+
+test('city labels hide when zoomed far out', async () => {
+  const page = await open();
+  await page.waitForSelector('.geo-label.city');
+  await page.evaluate(() => window.__plugMap.setZoom(5));
+  await page.waitForFunction(() => document.getElementById('map').classList.contains('zoom-far'));
+  assert.strictEqual(await page.locator('.geo-label.city').first().isVisible(), false);
+  await page.evaluate(() => window.__plugMap.setZoom(8));
+  await page.waitForFunction(() => !document.getElementById('map').classList.contains('zoom-far'));
+  assert.strictEqual(await page.locator('.geo-label.city').first().isVisible(), true);
+});
